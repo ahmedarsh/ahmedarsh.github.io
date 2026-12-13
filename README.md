@@ -1,74 +1,20 @@
-# Ahmed Arshad - Game Developer Portfolio
+# Ahmed Arshad — Portfolio
 
-Welcome to my professional portfolio website showcasing my expertise in game development, AI/ML integration, and technical leadership.
+Live at **https://ahmedarshad.me**. A static, dependency-free site (HTML, CSS, a little vanilla JS), deployed from this repo.
 
-## About Me
+## Structure
 
-I'm a Senior Game Developer with over 7 years of experience creating engaging games for mobile and console platforms using Unity3D and Unreal Engine. My expertise extends to AI and Machine Learning integration, where I've developed innovative features like dynamic NPCs and sentiment analysis systems.
+- `index.html` — the whole page (hero, work, experience, teaching, skills, contact)
+- `assets/css/site.css` — design system (Fraunces + Instrument Sans + JetBrains Mono, paper/ink palette, one signal colour)
+- `assets/js/site.js` — scroll reveal, active nav, contact form submit
+- `AeroTalon/` — built side project (a separate Vite/React build, not edited by hand)
+- `assets/cv/AhmedArshad.pdf` — résumé
+- `blog.html`, `index-old.html`, `assets/css/style.css`, `assets/js/{main,portfolio,blog,...}.js` — legacy files from the previous site, not used by the new homepage
 
-## Key Skills
+## Content source
 
-- **Game Development**: Unity3D, Unreal Engine, C#, C++, Mobile Optimization
-- **AI & Machine Learning**: Python, NLP, Reinforcement Learning, LangChain, OpenAI API
-- **Technical Leadership**: Team Management, Mentoring, Project Coordination
-- **Platforms**: iOS, Android, Console Development
+Content mirrors the latest résumé: Software Engineer at Newton Byte (Sep 2026 – present), ZPLAY (2022–2026), Mood Games, GeniTeam, Sablo Studio and Spirit Apps; founder of GameDice and Aperio Studio; casual tutor at Murdoch University; MIT (AI & Data Science).
 
-## Experience Highlights
+## Contact
 
-- **Senior Game Developer at ZPlay** (2022-Present): Leading full-cycle game development
-- **Senior Game Developer at Mood Games OU** (2021-2022): Developed prototypes and optimized performance
-- **Senior Software Engineer at GeniTeam Solutions** (2020-2021): AR/VR experiences and Unreal Engine training
-- **Senior Software Engineer at Sablo Studio** (2019-2020): Strategy games and team leadership
-- **Game Developer at Coding Squares** (2017-2019): Mobile game development and optimization
-
-## Featured Projects
-
-- **Sentiment-Driven NPC Interaction System**: AI-powered NPCs using NLP and speech synthesis
-- **Blobby Rush**: Realistic jelly simulation with advanced physics
-- **Dragon Car Challenge**: Car controller system with bezier paths
-- **Cross-Platform Development**: Games for iOS, Android, and console systems
-
-## Education
-
-- **Master of Science (M.S.) - AI & Data Science** at Murdoch University (2023-2025)
-- **Bachelor of Science (B.S.) - Information Technology** (2013-2017)
-
-## Contact Information
-
-- **Email**: ahmedch50@gmail.com
-- **Phone**: +61 429 639 836
-- **Location**: Perth, WA, Australia
-- **LinkedIn**: [Ahmed Arshad](https://www.linkedin.com/in/ahmed-arshad-game-dev)
-- **GitHub**: [ahmedarshad](https://github.com/ahmedarshad)
-
-## Website Features
-
-This portfolio website includes:
-
-- **About Section**: Professional overview and services
-- **Resume**: Detailed work experience and education
-- **Portfolio**: Showcase of projects with filtering
-- **Blog**: Technical articles and insights
-- **Contact**: Contact form and location information
-
-## Technologies Used
-
-- HTML5, CSS3, JavaScript
-- Responsive design
-- Dynamic content loading
-- Interactive portfolio filtering
-- Blog system with markdown support
-
-## Getting Started
-
-1. Clone this repository
-2. Open `index.html` in your web browser
-3. Navigate through the different sections to explore my work
-
-## License
-
-This project is for personal portfolio use. All rights reserved.
-
----
-
-*Built with passion for game development and technology innovation.*
+contact@ahmedarshad.me · Perth, WA

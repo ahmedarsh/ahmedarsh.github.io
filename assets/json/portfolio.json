@@ -1,224 +1,395 @@
 [
-  {
-    "id": 1,
-    "title": "Bus Mania - Car Parking Jam",
-    "category": "Mobile",
-    "image": "./assets/images/busMania.png",
-    "alt": "Bus Mania - Car Parking Jam",
-    "link": "https://play.google.com/store/apps/details?id=com.together.CrazyBus&hl=en_AU",
-    "links": {
-      "playstore": "https://play.google.com/store/apps/details?id=com.together.CrazyBus&hl=en_AU",
-      "ios": "https://apps.apple.com/us/app/bus-mania-car-parking-jam/id6587552527"
-    },
-    "description": "A challenging parking puzzle game where players navigate through colorful parking lots, solve puzzles, and ensure every passenger gets to their matching ride. Features unique gameplay mechanics and brain-teasing challenges."
+ {
+  "id": 1,
+  "title": "Bus Mania - Car Parking Jam",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/busMania.png",
+  "video": "./assets/videos/BusMania.mp4",
+  "links": {
+   "ios": "https://apps.apple.com/us/app/bus-mania-car-parking-jam/id6587552527",
+   "android": "https://play.google.com/store/apps/details?id=com.together.CrazyBus&hl=en_AU",
+   "playstore": "https://play.google.com/store/apps/details?id=com.together.CrazyBus&hl=en_AU"
   },
-  {
-    "id": 2,
-    "title": "Idle Construction 3D",
-    "category": "Mobile",
-    "image": "./assets/images/construction.png",
-    "alt": "Idle Construction 3D",
-    "link": "https://apps.apple.com/us/app/idle-construction-3d/id1473951944",
-    "links": {
-      "ios": "https://apps.apple.com/us/app/idle-construction-3d/id1473951944",
-      "playstore": "https://play.google.com/store/apps/details?id=com.gpp.idleconstruction&hl=en_AU"
-    },
-    "description": "3D construction simulation game with idle mechanics and progression systems. Players build and manage construction projects with realistic 3D graphics and engaging gameplay."
+  "description": "A challenging parking puzzle game where players navigate through colorful parking lots, solve puzzles, and ensure every passenger gets to their matching ride. Features unique gameplay mechanics and brain-teasing challenges."
+ },
+ {
+  "id": 2,
+  "title": "Idle Construction 3D",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/construction.png",
+  "video": null,
+  "links": {
+   "ios": "https://apps.apple.com/us/app/idle-construction-3d/id1473951944",
+   "playstore": "https://play.google.com/store/apps/details?id=com.gpp.idleconstruction&hl=en_AU"
   },
-  {
-    "id": 3,
-    "title": "Dive Fever",
-    "category": "Mobile",
-    "image": "./assets/images/dive.png",
-    "alt": "Dive Fever",
-    "link": "https://play.google.com/store/apps/details?id=com.together.DiveFever",
-    "description": "Fish & Sushi Time! Explore the sea, catch clown fishes, sharks, and even narwhals! Make them into sushi and sell to hungry customers. Earn lots of money and become the most successful billionaire!"
+  "description": "3D construction simulation game with idle mechanics and progression systems. Players build and manage construction projects with realistic 3D graphics and engaging gameplay."
+ },
+ {
+  "id": 3,
+  "title": "Fit Sort",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/FitsortIcon.png",
+  "video": "./assets/videos/FitSort.mp4",
+  "links": {
+   "android": "https://play.google.com/store/apps/details?id=com.hcgames.fitsortgp",
+   "playstore": "https://play.google.com/store/apps/details?id=com.hcgames.fitsortgp"
   },
-  {
-    "id": 4,
-    "title": "Mini Chef",
-    "category": "Mobile",
-    "image": "./assets/images/sushi.png",
-    "alt": "Mini Chef",
-    "link": "https://play.google.com/store/apps/details?id=com.together.MiniChef&hl=en_AU",
-    "description": "Have the most satisfying cooking animation. Manage the pocket kitchen, and earn lots of money with your mini chefs! Features smooth animations and engaging cooking mechanics."
+  "description": "Can you perfectly mix, match, and blend your way to victory?"
+ },
+ {
+  "id": 4,
+  "title": "Snake Hole Out",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/snakehole.png",
+  "video": "./assets/videos/snakehole.mp4",
+  "links": {
+   "android": "https://play.google.com/store/apps/details?id=com.zplay.SnakeHole",
+   "playstore": "https://play.google.com/store/apps/details?id=com.zplay.SnakeHole"
   },
-  {
-    "id": 5,
-    "title": "Screw Mania - Tool Box Jam",
-    "category": "Mobile",
-    "image": "./assets/images/screw.png",
-    "alt": "Screw Mania - Tool Box Jam",
-    "link": "http://play.google.com/store/apps/details?id=com.together.ScrewManiaGP&hl=en",
-    "description": "A puzzle game where players solve tool box jams by strategically moving screws and tools. Features challenging puzzles and satisfying mechanics."
+  "description": "A clever, colorful puzzle adventure that will twist your brain in the most satisfying way"
+ },
+ {
+  "id": 5,
+  "title": "Dive Fever",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/dive.png",
+  "video": null,
+  "links": {
+   "android": "https://play.google.com/store/apps/details?id=com.together.DiveFever",
+   "playstore": "https://play.google.com/store/apps/details?id=com.together.DiveFever"
   },
-  {
-    "id": 6,
-    "title": "Dragon Match 3D",
-    "category": "Mobile",
-    "image": "./assets/images/dragon.png",
-    "alt": "Dragon Match 3D",
-    "link": "https://apps.apple.com/au/app/dragon-match-3d/id6502593603",
-    "description": "3D matching puzzle game with dragon-themed graphics and engaging gameplay mechanics. Features stunning visuals and challenging levels."
+  "description": "Fish & Sushi Time! Explore the sea, catch clown fishes, sharks, and even narwhals! Make them into sushi and sell to hungry customers. Earn lots of money and become the most successful billionaire!"
+ },
+ {
+  "id": 6,
+  "title": "Mini Chef",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/sushi.png",
+  "video": null,
+  "links": {
+   "android": "https://play.google.com/store/apps/details?id=com.together.MiniChef&hl=en_AU",
+   "playstore": "https://play.google.com/store/apps/details?id=com.together.MiniChef&hl=en_AU"
   },
-  {
-    "id": 7,
-    "title": "Blobby Rush",
-    "category": "Mobile",
-    "image": "./assets/images/blobly.png",
-    "alt": "Blobby Rush",
-    "link": "https://apps.apple.com/us/app/blobby-rush/id1592305740",
-    "description": "Created realistic Jelly simulation for the Blobby Rush game with advanced physics and fluid dynamics. Features unique blob mechanics and smooth animations."
+  "description": "Have the most satisfying cooking animation. Manage the pocket kitchen, and earn lots of money with your mini chefs! Features smooth animations and engaging cooking mechanics."
+ },
+ {
+  "id": 7,
+  "title": "Screw Mania - Tool Box Jam",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/screw.png",
+  "video": null,
+  "links": {
+   "android": "http://play.google.com/store/apps/details?id=com.together.ScrewManiaGP&hl=en",
+   "playstore": "http://play.google.com/store/apps/details?id=com.together.ScrewManiaGP&hl=en"
   },
-  {
-    "id": 8,
-    "title": "Pearl Rush",
-    "category": "Mobile",
-    "image": "./assets/images/pearl.png",
-    "alt": "Pearl Rush",
-    "link": "https://apps.apple.com/us/app/pearl-rush/id1579854104",
-    "description": "Exciting pearl collection game with beautiful underwater graphics and engaging gameplay mechanics. Features smooth controls and challenging levels."
+  "description": "A puzzle game where players solve tool box jams by strategically moving screws and tools. Features challenging puzzles and satisfying mechanics."
+ },
+ {
+  "id": 8,
+  "title": "Wood Carve",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/wood.png",
+  "video": null,
+  "links": {
+   "ios": "https://apps.apple.com/us/app/wood-carve/id1493179554"
   },
-  {
-    "id": 9,
-    "title": "Stuffed Toy 3D",
-    "category": "Mobile",
-    "image": "./assets/images/stuffed.png",
-    "alt": "Stuffed Toy 3D",
-    "link": "https://apps.apple.com/us/app/stuffed-toy-3d/id1509452305",
-    "description": "3D stuffed toy simulation game with realistic physics and engaging gameplay. Features beautiful graphics and satisfying toy interactions."
+  "description": "Wood Carving Creative Artwork - An ornamental objects carving concept where you can craft beautiful wooden artwork. Features realistic physics for woodcarving and thousands of levels from simple designs to complex timber artifacts."
+ },
+ {
+  "id": 9,
+  "title": "Incognito Popstar",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/popstar.png",
+  "video": null,
+  "links": {
+   "ios": "https://apps.apple.com/us/app/incognito-popstar/id1607998853"
   },
-  {
-    "id": 10,
-    "title": "Idle Home Makeover",
-    "category": "Mobile",
-    "image": "./assets/images/home.png",
-    "alt": "Idle Home Makeover",
-    "link": "https://apps.apple.com/us/app/idle-home-makeover/id1510732870",
-    "description": "Idle home renovation game where players transform houses with beautiful makeovers. Features progression systems and satisfying renovation mechanics."
+  "description": "Will they recognize you? Get to your car without getting caught by your fans! Change your clothes and try not to be recognized while fulfilling Popstar's wishes."
+ },
+ {
+  "id": 10,
+  "title": "Blobby Rush",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/blobly.png",
+  "video": null,
+  "links": {
+   "ios": "https://apps.apple.com/us/app/blobby-rush/id1592305740"
   },
-  {
-    "id": 0,
-    "title": "Custom LLM",
-    "category": "AI/ML",
-    "order": 0,
-    "image": "./assets/images/llm.png",
-    "alt": "Custom LLM",
-    "description": "Built a custom LLM pipeline from scratch, covering data preparation, training workflow, evaluation, and integration into real-world tooling—focused on controllability, latency, and product-ready deployment."
+  "description": "Created realistic Jelly simulation for the Blobby Rush game with advanced physics and fluid dynamics. Features unique blob mechanics and smooth animations."
+ },
+ {
+  "id": 11,
+  "title": "Pearl Rush",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/pearl.png",
+  "video": null,
+  "links": {
+   "ios": "https://apps.apple.com/us/app/pearl-rush/id1579854104"
   },
-  {
-    "id": 11,
-    "title": "Sentiment-Driven NPC Interaction System",
-    "category": "AI/ML",
-    "image": "./assets/images/project-1.jpg",
-    "alt": "AI NPC Interaction System",
-    "description": "Dynamic NPC interaction system for Unity-based games using NLP for sentiment analysis, speech synthesis, and Reinforcement Learning to adapt NPC behavior based on player interactions."
+  "description": "Exciting pearl collection game with beautiful underwater graphics and engaging gameplay mechanics. Features smooth controls and challenging levels."
+ },
+ {
+  "id": 11,
+  "title": "Stuffed Toy 3D",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/stuffed.png",
+  "video": null,
+  "links": {
+   "ios": "https://apps.apple.com/us/app/stuffed-toy-3d/id1509452305"
   },
-  {
-    "id": 12,
-    "title": "Dragon Car Challenge",
-    "category": "Mobile Casual",
-    "image": "./assets/images/project-3.jpg",
-    "alt": "Dragon Car Challenge",
-    "description": "Designed Car Controller system with bezier paths for smooth vehicle movement and challenging gameplay mechanics."
+  "description": "3D stuffed toy simulation game with realistic physics and engaging gameplay. Features beautiful graphics and satisfying toy interactions."
+ },
+ {
+  "id": 13,
+  "title": "Idle Home Makeover",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/home.png",
+  "video": null,
+  "links": {
+   "ios": "https://apps.apple.com/us/app/idle-home-makeover/id1510732870"
   },
-  {
-    "id": 13,
-    "title": "Base Runner Controller",
-    "category": "Mobile Casual",
-    "image": "./assets/images/project-4.png",
-    "alt": "Base Runner Controller",
-    "description": "Implemented versatile Base Runner Controller with stacking movements and advanced character control systems."
+  "description": "Idle home renovation game where players transform houses with beautiful makeovers. Features progression systems and satisfying renovation mechanics."
+ },
+ {
+  "id": 14,
+  "title": "Dragon Match 3D",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/dragon.png",
+  "video": null,
+  "links": {
+   "ios": "https://apps.apple.com/au/app/dragon-match-3d/id6502593603"
   },
-  {
-    "id": 14,
-    "title": "Strategy Game Module",
-    "category": "Mobile Casual",
-    "image": "./assets/images/project-6.png",
-    "alt": "Strategy Game Module",
-    "description": "Created comprehensive module for strategy games with AI opponents and complex decision-making systems."
+  "description": "3D matching puzzle game with dragon-themed graphics and engaging gameplay mechanics. Features stunning visuals and challenging levels."
+ },
+ {
+  "id": 15,
+  "title": "Town Demolish",
+  "category": "Mobile",
+  "order": 100,
+  "image": "./assets/images/town.png",
+  "video": null,
+  "links": {
+   "android": "https://play.google.com/store/apps/details?id=com.zplayhc.monstertown&hl=en_AU",
+   "playstore": "https://play.google.com/store/apps/details?id=com.zplayhc.monstertown&hl=en_AU"
   },
-  {
-    "id": 15,
-    "title": "Multiplayer Game Development",
-    "category": "Mobile Casual",
-    "image": "./assets/images/project-7.png",
-    "alt": "Multiplayer Game Development",
-    "description": "Developed multiplayer games using Photon networking system with real-time synchronization and player interactions."
+  "description": "The most enjoyable destruction experience! Smash all the buildings, destroy the whole world! Features casual gameplay with satisfying destruction mechanics."
+ },
+ {
+  "id": 0,
+  "title": "Custom LLM",
+  "category": "AI/ML",
+  "order": 0,
+  "image": "./assets/images/llm.png",
+  "video": null,
+  "links": {},
+  "description": "Built a custom LLM pipeline from scratch, covering data preparation, training workflow, evaluation, and integration into real-world tooling\u2014focused on controllability, latency, and product-ready deployment."
+ },
+ {
+  "id": 16,
+  "title": "Sentiment-Driven NPC Interaction System",
+  "category": "AI/ML",
+  "order": 100,
+  "image": "./assets/images/npc.png",
+  "video": null,
+  "links": {},
+  "description": "<b>Developed a dynamic NPC interaction system for a Unity-based game, enhancing immersion through voice-driven, emotionally intelligent NPCs.</b><br><ul><li><b>Emotionally Responsive NPCs:</b> NPCs analyze player dialogue sentiment and adapt their behavior (friendly, angry, neutral), triggering quests, clues, or challenges.</li><li><b>Voice Integration:</b> NPCs speak directly to the player using speech synthesis, making interactions more natural and immersive.</li><li><b>Dynamic Quest System:</b> NPCs offer quests based on the emotional tone of conversations, such as guiding players to treasures or solving puzzles.</li><li><b>Replayability:</b> Player reputation affects future NPC responses, enabling multiple outcomes based on prior choices.</li><li><b>Technologies:</b> Unity3D, Python (NLP & RL), Text-to-Speech (Speech Synthesis), Unity NavMesh.</li></ul>"
+ },
+ {
+  "id": 17,
+  "title": "AI Agent for University Application Assessment",
+  "category": "AI/ML",
+  "order": 100,
+  "image": "./assets/images/grade.png",
+  "video": null,
+  "links": {},
+  "description": "<b>Build an AI agent for automating the initial assessment of university applications.</b><br><ul><li>Developed a rule-based and ML-powered agent to classify applications as Unqualified, Conditional, or Unconditional based on historical data and admission criteria.</li><li>Integrated evaluation of personal statements using lightweight NLP models to assess \"genuine student\" intent.</li><li>Implemented and tested the solution in Databricks; built a dashboard for admissions teams to review and interpret decisions.</li><li>Delivered a scalable, fair, and energy-efficient system that significantly reduced manual workload and processing time.</li></ul>"
+ },
+ {
+  "id": 18,
+  "title": "Interactive Crime Data Visualization (Python)",
+  "category": "AI/ML",
+  "order": 100,
+  "image": "./assets/images/visualisation.png",
+  "video": null,
+  "links": {},
+  "description": "<b>Developed an interactive dashboard to analyze Los Angeles crime data (2020\u20132024) using Python.</b><br><ul><li>Used Pandas, Plotly, and Dash to explore trends by time, location, and demographics.</li><li>Identified high-risk regions, highlighting the impact of HIV co-infection on TB spread.</li><li>Focused on data storytelling to support public safety insights for policymakers, journalists, and law enforcement.</li></ul>"
+ },
+ {
+  "id": 19,
+  "title": "Global Tuberculosis (TB) Burden Analysis (Tableau)",
+  "category": "AI/ML",
+  "order": 100,
+  "image": "./assets/images/tb.png",
+  "video": null,
+  "links": {},
+  "description": "<b>Designed an interactive Tableau dashboard to analyze global TB trends, regional disparities, and healthcare gaps.</b><br><ul><li>Visualized TB incidence, mortality rates, and case detection variations across countries.</li><li>Built geospatial heatmaps and time-series charts for identifying crime hotspots and victim patterns.</li><li>Provided data-driven recommendations to support public health interventions and policy decisions.</li></ul>"
+ },
+ {
+  "id": 20,
+  "title": "Data Mining for Phishing Detection & Student Dropout Prediction",
+  "category": "AI/ML",
+  "order": 100,
+  "image": "./assets/images/mining.png",
+  "video": null,
+  "links": {},
+  "description": "<b>Explored real-world applications of data mining using two datasets: phishing website detection and student dropout prediction.</b><br><ul><li>Applied algorithms like Random Forest, Decision Trees, and SVM to classify phishing websites and predict academic outcomes.</li><li>Analyzed key features influencing student success, identifying academic performance as the strongest predictor of retention.</li><li>Demonstrated how machine learning can support cybersecurity and educational interventions through data-driven insights.</li></ul>"
+ },
+ {
+  "id": 21,
+  "title": "Scary Teacher 3D",
+  "category": "AAA Titles",
+  "order": 100,
+  "image": "./assets/images/teacher.png",
+  "video": "./assets/videos/video1.mp4",
+  "links": {
+   "ios": "https://apps.apple.com/us/app/scary-teacher-3d/id1250783151",
+   "playstore": "https://play.google.com/store/apps/details?id=com.zakg.scaryteacher.hellgame&hl=en",
+   "steam": "https://store.steampowered.com/app/971470/Scary_Teacher_3D/"
   },
-  {
-    "id": 16,
-    "title": "AR/VR Experiences",
-    "category": "Mobile Casual",
-    "image": "./assets/images/project-8.jpg",
-    "alt": "AR/VR Experiences",
-    "description": "Created immersive augmented reality experiences using Unity3D and Unreal Engine for mobile platforms."
+  "description": "Steam-based 3D adventure game featuring interactive gameplay with a unique teacher character and immersive environments."
+ },
+ {
+  "id": 22,
+  "title": "Amelie And The Lost Spirit",
+  "category": "AAA Titles",
+  "order": 100,
+  "image": "./assets/images/amilia.jpg",
+  "video": "./assets/videos/video2.mp4",
+  "links": {
+   "playstore": "https://play.google.com/store/apps/details?id=com.zakg.scaryteacher.escape.games&hl=en_AU",
+   "steam": "https://store.steampowered.com/app/2848950/Amelie_And_The_Lost_Spirit/"
   },
-  {
-    "id": 17,
-    "title": "Playable Ads Optimization",
-    "category": "Mobile Casual",
-    "image": "./assets/images/project-9.png",
-    "alt": "Playable Ads Optimization",
-    "description": "Optimized playable ads for maximum speed and performance across modern mobile devices with advanced compression techniques."
+  "description": "Steam adventure game with captivating storytelling and exploration mechanics in a mystical world."
+ },
+ {
+  "id": 23,
+  "title": "Real Highway Car Racing Game",
+  "category": "AAA Titles",
+  "order": 100,
+  "image": "./assets/images/car.png",
+  "video": "./assets/videos/video4.mp4",
+  "links": {
+   "android": "https://play.google.com/store/apps/details?id=com.gamexis.racing.ferocity.apps&hl=en_US",
+   "playstore": "https://play.google.com/store/apps/details?id=com.gamexis.racing.ferocity.apps&hl=en_US"
   },
-  {
-    "id": 18,
-    "title": "AI NPC Demo",
-    "category": "Videos",
-    "type": "video",
-    "video": "./assets/videos/CubeSurfer.mp4",
-    "alt": "AI NPC Interaction Demo",
-    "description": "Demonstration of emotionally responsive NPCs using sentiment analysis and speech synthesis."
+  "description": "High-speed car racing game with luxury cars, multiple game modes, and stunning 3D environments. Features traffic rush, challenges, time trials, and police chase modes."
+ },
+ {
+  "id": 24,
+  "title": "Sniper Shooter Mission Games",
+  "category": "AAA Titles",
+  "order": 100,
+  "image": "./assets/images/sniper.png",
+  "video": "./assets/videos/video5.mp4",
+  "links": {
+   "android": "https://play.google.com/store/apps/details?id=com.lf.sniper.gun.shooter.free.apps",
+   "playstore": "https://play.google.com/store/apps/details?id=com.lf.sniper.gun.shooter.free.apps"
   },
-  {
-    "id": 19,
-    "title": "Game Development Showcase",
-    "category": "Videos",
-    "type": "video",
-    "video": "./assets/videos/Hunter'sJungle%20Path.mp4",
-    "alt": "Game Development Showcase",
-    "description": "Showcase of various mobile games developed using Unity3D and Unreal Engine."
+  "description": "Sniper shooting mission game with precision targeting mechanics and challenging mission-based gameplay."
+ },
+ {
+  "id": 25,
+  "title": "Kung Fu Karate Boxing Games 3D",
+  "category": "AAA Titles",
+  "order": 100,
+  "image": "./assets/images/krate.png",
+  "video": "./assets/videos/video6.mp4",
+  "links": {
+   "android": "https://play.google.com/store/apps/details?id=com.gxs.karatefighting.superhero.king.fighting.games&hl=en_US",
+   "playstore": "https://play.google.com/store/apps/details?id=com.gxs.karatefighting.superhero.king.fighting.games&hl=en_US"
   },
-  {
-    "id": 20,
-    "title": "Performance Optimization Demo",
-    "category": "Videos",
-    "type": "video",
-    "video": "./assets/videos/PrisonEscape.mp4",
-    "alt": "Performance Optimization Demo",
-    "description": "Demonstration of game performance optimization techniques and profiling tools."
+  "description": "Epic kung fu fighting game with 17 skilled fighters, 12 diverse zones, and PVP battles. Features unique abilities, dynamic weather conditions, and intense martial arts combat mechanics."
+ },
+ {
+  "id": 26,
+  "title": "FPS Shooting Games - Gun Game",
+  "category": "AAA Titles",
+  "order": 100,
+  "image": "./assets/images/fpsShooter.png",
+  "video": "./assets/videos/video3.mp4",
+  "links": {
+   "android": "https://play.google.com/store/apps/details?id=com.fun.games.commando.black.shadow",
+   "playstore": "https://play.google.com/store/apps/details?id=com.fun.games.commando.black.shadow"
   },
-  {
-    "id": 21,
-    "title": "SDK Development",
-    "category": "Mobile Casual",
-    "image": "./assets/images/idle-bank.jpg",
-    "alt": "SDK Development",
-    "description": "Developed SDKs for backend-as-a-service, streamlining integration processes for new game features."
+  "description": "First-person shooter mobile game featuring gun combat mechanics and tactical gameplay."
+ },
+ {
+  "id": 27,
+  "title": "Bike Stunt Game: Tricks Master",
+  "category": "AAA Titles",
+  "order": 100,
+  "image": "./assets/images/bike.png",
+  "video": null,
+  "links": {
+   "android": "https://play.google.com/store/apps/details?id=com.knights.bikesstunt.motomaster",
+   "playstore": "https://play.google.com/store/apps/details?id=com.knights.bikesstunt.motomaster"
   },
-  {
-    "id": 22,
-    "title": "Machine Learning Integration",
-    "category": "AI/ML",
-    "image": "./assets/images/figurine-art.jpg",
-    "alt": "Machine Learning Integration",
-    "description": "Integrated machine learning models for dynamic game content generation and player behavior analysis."
+  "description": "Award-winning bike stunt game with 250+ million downloads. Features freeride quests, light trigger modes, party fun, and multiplayer challenges with stunning visuals."
+ },
+ {
+  "id": 28,
+  "title": "Mini Car Racing Game",
+  "category": "AAA Titles",
+  "order": 100,
+  "image": "./assets/images/minicar.png",
+  "video": null,
+  "links": {
+   "android": "https://play.google.com/store/apps/details?id=com.ht.mini.car.raceway.endless.drive",
+   "playstore": "https://play.google.com/store/apps/details?id=com.ht.mini.car.raceway.endless.drive"
   },
-  {
-    "id": 23,
-    "title": "Cross-Platform Development",
-    "category": "Mobile Casual",
-    "image": "./assets/images/sneaker-art.jpg",
-    "alt": "Cross-Platform Development",
-    "description": "Developed games for multiple platforms including iOS, Android, and console systems with optimized performance."
+  "description": "Endless driving mobile racing game with mini cars and challenging raceway environments."
+ },
+ {
+  "id": 29,
+  "title": "Pixel Art - Block Puzzle",
+  "category": "Mobile",
+  "order": -9,
+  "image": "./assets/images/pixel-block.webp",
+  "video": null,
+  "links": {
+   "playstore": "https://play.google.com/store/apps/details?id=com.zplay.pixelBlock",
+   "android": "https://play.google.com/store/apps/details?id=com.zplay.pixelBlock"
   },
-  {
-    "id": 24,
-    "title": "Team Leadership Projects",
-    "category": "Mobile Casual",
-    "image": "./assets/images/web-master.jpg",
-    "alt": "Team Leadership Projects",
-    "description": "Led development teams, mentored junior developers, and managed project timelines for successful game releases."
-  }
+  "description": "Place colorful blocks, complete beautiful pixel art and relax with every puzzle."
+ },
+ {
+  "id": 30,
+  "title": "Fit Puzzle",
+  "category": "Mobile",
+  "order": -8,
+  "image": "./assets/images/fit-puzzle.webp",
+  "video": null,
+  "links": {
+   "playstore": "https://play.google.com/store/apps/details?id=com.zplay.fitPuzzle",
+   "android": "https://play.google.com/store/apps/details?id=com.zplay.fitPuzzle"
+  },
+  "description": "Relax, rotate and fit colorful pieces into satisfying puzzles."
+ },
+ {
+  "id": 31,
+  "title": "Sticker Solitaire Card",
+  "category": "Mobile",
+  "order": -7,
+  "image": "./assets/images/sticker-solitaire.webp",
+  "video": null,
+  "links": {
+   "playstore": "https://play.google.com/store/apps/details?id=com.zplay.stickerSolitaire",
+   "android": "https://play.google.com/store/apps/details?id=com.zplay.stickerSolitaire"
+  },
+  "description": "Solve stunning sticker puzzles with a fresh twist on classic solitaire."
+ }
 ]

@@ -1,784 +1,208 @@
 <!DOCTYPE html>
-<html class="dark" lang="en">
+<html lang="en" class="no-js">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta name="description" content="Ahmed Arshad - Senior Game Engineer specializing in Unity3D, C#, mobile games, and performance optimization. 8+ years building immersive 3D applications."/>
-<meta property="og:title" content="Ahmed Arshad - Game Engineer Portfolio"/>
-<meta property="og:description" content="Senior Software Engineer with 8+ years developing interactive 3D applications using Unity3D and C#."/>
-<title>Ahmed Arshad - Game Engineer Portfolio</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ahmed Arshad | Software Engineer &amp; Game Developer (Unity, C#, Python)</title>
+<meta name="description" content="Ahmed Arshad is a Perth-based software engineer and game developer with nearly 10 years in Unity and C#: gameplay systems, internal tools, backend SDKs and mobile performance for live titles. Casual tutor at Murdoch University; MIT (AI &amp; Data Science).">
+<link rel="canonical" href="https://ahmedarshad.me/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ahmedarshad.me/">
+<meta property="og:title" content="Ahmed Arshad | Software Engineer &amp; Game Developer">
+<meta property="og:description" content="Nearly 10 years building Unity/C# games, tools and backend services for live mobile titles. Perth, WA.">
+<meta property="og:image" content="https://ahmedarshad.me/assets/images/my-profile.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f0e8">
 <link rel="icon" type="image/x-icon" href="./assets/images/logo.ico">
-<link rel="icon" type="image/png" sizes="32x32" href="./assets/images/logo.png">
-<link rel="icon" type="image/png" sizes="16x16" href="./assets/images/logo.png">
+<link rel="icon" type="image/png" href="./assets/images/logo.png">
 <link rel="apple-touch-icon" href="./assets/images/logo.png">
-<link rel="shortcut icon" type="image/png" href="./assets/images/logo.png">
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    colors: {
-                        "primary": "#00D7FD",
-                        "primary-dark": "#00b8d9",
-                        "background-light": "#f5f6f8",
-                        "background-dark": "#0f1323",
-                        "surface-dark": "#1a1f36",
-                        "surface-light": "#ffffff",
-                    },
-                    fontFamily: {
-                        "display": ["Plus Jakarta Sans", "sans-serif"],
-                        "body": ["Noto Sans", "sans-serif"],
-                    },
-                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px"},
-                },
-            },
-        }
-    </script>
-<link rel="stylesheet" href="./assets/css/custom.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./assets/css/site.css?v=20261213">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Ahmed Arshad","jobTitle":"Software Engineer & Game Developer","url":"https://ahmedarshad.me","email":"contact@ahmedarshad.me","address":{"@type":"PostalAddress","addressLocality":"Perth","addressRegion":"WA","addressCountry":"AU"},"alumniOf":["Murdoch University","University of Education Lahore"],"knowsAbout":["Unity","C#","Python","Game development","Performance optimisation","Machine learning"],"sameAs":["https://www.linkedin.com/in/ahmedarsh/","https://github.com/ahmedarsh/"]}</script>
 </head>
-<body class="bg-background-dark text-white font-display antialiased selection:bg-primary selection:text-black">
-<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
-<!-- Glass Navbar -->
-<nav class="fixed top-0 left-0 right-0 z-50 border-b border-[#272a3a] glass-nav transition-all duration-300" id="navbar">
-<div class="flex items-center justify-between px-6 py-4 lg:px-20 max-w-[1440px] mx-auto w-full">
-<div class="flex items-center gap-3 text-white">
-<div class="size-8 rounded bg-gradient-to-br from-primary to-cyan-800 flex items-center justify-center text-white">
-<span class="material-symbols-outlined text-[20px]">sports_esports</span>
-</div>
-<a href="#home" class="text-white text-lg font-bold leading-tight tracking-tight hover:text-primary transition-colors">Ahmed Arshad</a>
-</div>
-<div class="hidden md:flex items-center gap-8">
-<div class="flex items-center gap-8">
-<!-- Home Dropdown -->
-<div class="relative group" id="home-dropdown">
-<button class="nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors flex items-center gap-1" id="home-dropdown-btn" aria-expanded="false" aria-haspopup="true">
-<span>Home</span>
-<span class="material-symbols-outlined text-base transition-transform group-hover:rotate-180" style="font-size: 18px;">keyboard_arrow_down</span>
-</button>
-<div class="absolute top-full left-0 mt-2 w-48 bg-surface-dark border border-gray-700 rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50" id="home-dropdown-menu">
-<div class="py-2">
-<a class="nav-link block px-4 py-2 text-gray-300 hover:text-white hover:bg-surface-dark/50 text-sm font-medium transition-colors" href="#home">Go to Top</a>
-<div class="border-t border-gray-700 my-1"></div>
-<a class="nav-link block px-4 py-2 text-gray-300 hover:text-white hover:bg-surface-dark/50 text-sm font-medium transition-colors" href="#about">About</a>
-<a class="nav-link block px-4 py-2 text-gray-300 hover:text-white hover:bg-surface-dark/50 text-sm font-medium transition-colors" href="#work">Projects</a>
-<a class="nav-link block px-4 py-2 text-gray-300 hover:text-white hover:bg-surface-dark/50 text-sm font-medium transition-colors" href="#skills">Skills</a>
-<a class="nav-link block px-4 py-2 text-gray-300 hover:text-white hover:bg-surface-dark/50 text-sm font-medium transition-colors" href="#career">Experience</a>
-</div>
-</div>
-</div>
-<a class="nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors" href="#contact">Contact</a>
-</div>
-    <a href="./assets/cv/AhmedArshad.pdf" target="_blank" rel="noopener" class="flex items-center justify-center rounded-lg h-9 px-4 bg-primary hover:bg-primary-dark transition-colors text-white text-sm font-bold shadow-lg shadow-primary/20" id="download-cv-btn">
-    <span class="truncate">Download CV</span>
-    </a>
-</div>
-<button class="md:hidden text-white" id="mobile-menu-btn" aria-label="Toggle menu">
-<span class="material-symbols-outlined">menu</span>
-</button>
-</div>
-<!-- Mobile Menu -->
-<div class="hidden md:hidden absolute top-full left-0 right-0 bg-surface-dark border-b border-[#272a3a] glass-nav" id="mobile-menu">
-<div class="flex flex-col p-6 gap-4">
-<!-- Home with sub-items -->
-<div class="flex flex-col">
-<button class="nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors flex items-center justify-between w-full text-left" id="mobile-home-btn" aria-expanded="false">
-<span>Home</span>
-<span class="material-symbols-outlined text-base transition-transform" style="font-size: 18px;">keyboard_arrow_down</span>
-</button>
-<div class="hidden flex-col pl-4 mt-2 gap-2" id="mobile-home-submenu">
-<a class="nav-link text-gray-400 hover:text-white text-sm font-medium transition-colors" href="#home">Go to Top</a>
-<a class="nav-link text-gray-400 hover:text-white text-sm font-medium transition-colors" href="#about">About</a>
-<a class="nav-link text-gray-400 hover:text-white text-sm font-medium transition-colors" href="#work">Projects</a>
-<a class="nav-link text-gray-400 hover:text-white text-sm font-medium transition-colors" href="#skills">Skills</a>
-<a class="nav-link text-gray-400 hover:text-white text-sm font-medium transition-colors" href="#career">Experience</a>
-</div>
-</div>
-<a class="nav-link text-gray-300 hover:text-white text-sm font-medium transition-colors" href="#contact">Contact</a>
-    <a href="./assets/cv/AhmedArshad.pdf" target="_blank" rel="noopener" class="flex items-center justify-center rounded-lg h-10 px-4 bg-primary hover:bg-primary-dark transition-colors text-white text-sm font-bold shadow-lg shadow-primary/20">
-    Download CV
-    </a>
-</div>
-</div>
-</nav>
+<body>
+<a class="skip" href="#work">Skip to content</a>
 
-<main class="flex flex-col w-full pt-16">
-<!-- Hero Section -->
-<section class="relative flex flex-col lg:flex-row items-center justify-center min-h-[90vh] w-full px-4 py-12 lg:py-20 overflow-hidden max-w-[1440px] mx-auto" id="home">
-<div class="absolute inset-0 w-full h-full z-0">
-<div class="absolute inset-0 bg-gradient-to-b from-background-dark/80 via-background-dark/95 to-background-dark z-10"></div>
-<div class="w-full h-full bg-cover bg-center bg-no-repeat opacity-20" style='background-image: url("https://images.unsplash.com/photo-1511512578047-dfb367046420?w=1920");'></div>
-</div>
-<div class="relative z-10 w-full flex flex-col lg:flex-row items-center lg:items-center justify-between gap-12 lg:px-10">
-<div class="flex flex-col items-center lg:items-start text-center lg:text-left gap-6 lg:w-1/2">
-<h1 class="text-5xl md:text-6xl lg:text-7xl font-black tracking-tighter text-white leading-[1.1]">
-Crafting <br/>
-<span class="text-gradient">Immersive Worlds</span>
-</h1>
-    <p class="text-gray-400 text-lg md:text-xl font-light leading-relaxed max-w-xl">
-        Senior game engineer with over eight years of experience building and supporting real-time interactive experiences. Focused on delivering stable, performant gameplay systems and production-ready solutions for shipped titles.
-    </p>
-    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-dark/70 border border-gray-700/60 backdrop-blur-sm mt-2">
-    <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
-    <span class="text-xs font-semibold text-gray-300 uppercase tracking-wider">Open to Opportunities</span>
-    </div>
-    <div class="flex flex-wrap gap-4 mt-4 justify-center lg:justify-start w-full">
-    <a href="#work" class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-primary hover:bg-primary-dark text-white text-base font-bold transition-all hover:scale-105 shadow-xl shadow-primary/25" aria-label="See What I've Built - View Projects">
-    See What I've Built
-    </a>
-<a href="#skills" class="flex min-w-[160px] cursor-pointer items-center justify-center rounded-lg h-12 px-6 bg-surface-dark border border-gray-700 hover:border-primary text-white text-base font-bold transition-all hover:scale-105" aria-label="How I Work - View Skills">
-How I Work
-</a>
-</div>
-<div class="mt-8 pt-8 border-t border-gray-800 w-full max-w-md">
-<p class="text-sm text-gray-500 font-semibold uppercase tracking-wider mb-3">Core Expertise</p>
-<div class="flex flex-wrap gap-4 justify-center lg:justify-start text-gray-300 text-sm">
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-primary text-base">check_circle</span>
-<span>Unity3D</span>
-</div>
-<div class="flex items-center gap-2">
-<span class="material-symbols-outlined text-primary text-base">check_circle</span>
-<span>C#</span>
-</div>
-    <div class="flex items-center gap-2">
-    <span class="material-symbols-outlined text-primary text-base">check_circle</span>
-    <span>C++</span>
-    </div>
-    <div class="flex items-center gap-2">
-    <span class="material-symbols-outlined text-primary text-base">check_circle</span>
-    <span>Unreal Engine</span>
-    </div>
-    <div class="flex items-center gap-2">
-    <span class="material-symbols-outlined text-primary text-base">check_circle</span>
-    <span>Mobile/WebGL</span>
-    </div>
-    <div class="flex items-center gap-2">
-    <span class="material-symbols-outlined text-primary text-base">check_circle</span>
-    <span>PC/Steam</span>
-    </div>
-    </div>
-</div>
-</div>
-    <div class="relative lg:w-1/2 flex justify-center lg:justify-end mt-10 lg:mt-0">
-    <div class="flex flex-col items-center gap-3 w-full max-w-[520px]">
-    <div class="relative w-[300px] h-[300px] md:w-[450px] md:h-[450px] lg:w-[500px] lg:h-[600px] rounded-2xl overflow-hidden shadow-2xl shadow-primary/20 border border-gray-800 bg-surface-dark card-hover-effect">
-    <img alt="Ahmed Arshad Portrait" class="w-full h-full object-cover object-top" src="./assets/images/my-profile.jpg" loading="eager"/>
-    <div class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-transparent opacity-60"></div>
-    <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-primary/30 rounded-full blur-3xl"></div>
-    <div class="absolute -top-6 -left-6 w-32 h-32 bg-cyan-500/20 rounded-full blur-3xl"></div>
-    </div>
-
-    <div class="w-full flex flex-wrap justify-center gap-2 pt-1">
-<a href="https://www.linkedin.com/in/ahmedarsh/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3 py-2 rounded-full bg-surface-dark/60 border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.10)] transition-all text-sm text-gray-200">
-<svg class="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
-LinkedIn
-</a>
-<a href="https://github.com/ahmedarsh/" target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-3 py-2 rounded-full bg-surface-dark/60 border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.10)] transition-all text-sm text-gray-200">
-<svg class="w-5 h-5 text-primary" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>
-GitHub
-</a>
-    <a href="https://wa.me/61429639836?text=Hi%20Ahmed%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary hover:bg-primary-dark text-white font-semibold transition-all text-sm shadow-lg shadow-primary/20">
-    <svg class="w-5 h-5" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M19.11 17.48c-.27-.14-1.61-.79-1.86-.88-.25-.09-.43-.14-.61.14-.18.27-.7.88-.86 1.06-.16.18-.32.2-.59.07-.27-.14-1.14-.42-2.17-1.34-.8-.71-1.34-1.59-1.5-1.86-.16-.27-.02-.42.12-.56.13-.13.27-.32.41-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.14-.61-1.48-.84-2.03-.22-.53-.45-.46-.61-.47h-.52c-.18 0-.48.07-.73.34-.25.27-.95.93-.95 2.27 0 1.34.98 2.63 1.12 2.82.14.18 1.93 2.95 4.68 4.13.65.28 1.16.45 1.56.57.66.21 1.26.18 1.73.11.53-.08 1.61-.66 1.84-1.3.23-.64.23-1.18.16-1.3-.07-.11-.25-.18-.52-.32zM16.02 5.33c-5.88 0-10.67 4.79-10.67 10.67 0 1.88.49 3.65 1.35 5.19L5.33 26.67l5.63-1.33c1.48.81 3.18 1.28 5.06 1.28 5.88 0 10.67-4.79 10.67-10.67S21.9 5.33 16.02 5.33zm0 19.45c-1.69 0-3.27-.46-4.64-1.26l-.33-.19-3.34.79.89-3.25-.22-.33c-.86-1.4-1.36-3.04-1.36-4.8 0-5 4.06-9.06 9.06-9.06s9.06 4.06 9.06 9.06-4.06 9.05-9.06 9.05z"></path></svg>
-    Let's Talk
-    </a>
-    </div>
-</div>
-</div>
-</div>
-<div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 opacity-60 animate-bounce hidden lg:flex">
-<span class="text-xs text-gray-400 uppercase tracking-widest">Scroll</span>
-<span class="material-symbols-outlined text-white">keyboard_arrow_down</span>
-</div>
-</section>
-
-<!-- About Section -->
-<section class="py-20 px-4 md:px-10 lg:px-20 bg-background-dark border-b border-[#272a3a]" id="about">
-<div class="max-w-6xl mx-auto">
-<div class="text-center mb-12">
-<h2 class="text-3xl md:text-4xl font-bold text-white mb-4">About Me</h2>
-    <p class="text-gray-400 text-lg max-w-2xl mx-auto">
-        I design and deliver Unity games from early development through to release. My work centres on building reliable systems, improving performance, and creating workflows that help teams move faster. I enjoy tackling complex technical challenges and working closely with designers and producers to refine gameplay and ensure a polished player experience across mobile and PC    </p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
-<div class="rounded-2xl bg-surface-dark border border-gray-800 p-6 card-hover-effect">
-<div class="text-primary text-4xl mb-4">
-<span class="material-symbols-outlined">code</span>
-</div>
-<h3 class="text-xl font-bold text-white mb-2">Clean Code</h3>
-<p class="text-gray-400 text-sm">Designing and maintaining clean, modular systems using OOP principles and design patterns.</p>
-</div>
-<div class="rounded-2xl bg-surface-dark border border-gray-800 p-6 card-hover-effect">
-<div class="text-primary text-4xl mb-4">
-<span class="material-symbols-outlined">speed</span>
-</div>
-<h3 class="text-xl font-bold text-white mb-2">Performance</h3>
-<p class="text-gray-400 text-sm">Optimising graphics rendering, CPU, GPU, and memory usage using Unity profiling tools.</p>
-</div>
-<div class="rounded-2xl bg-surface-dark border border-gray-800 p-6 card-hover-effect">
-<div class="text-primary text-4xl mb-4">
-<span class="material-symbols-outlined">groups</span>
-</div>
-<h3 class="text-xl font-bold text-white mb-2">Collaboration</h3>
-<p class="text-gray-400 text-sm">Working closely with product owners, engineers, designers, and stakeholders in Agile teams.</p>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Companies Section -->
-<section class="py-16 px-4 md:px-10 lg:px-20 bg-background-dark border-b border-[#272a3a]">
-<div class="max-w-6xl mx-auto">
-<div class="mb-10 text-center">
-<h2 class="text-2xl md:text-3xl font-bold text-white mb-2">Trusted By Innovators</h2>
-<p class="text-gray-400">Delivering high-quality games for industry leaders.</p>
-</div>
-<div class="relative group">
-<button class="clients-slider-nav clients-slider-left absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-surface-dark/90 hover:bg-surface-dark border border-gray-700 rounded-full w-10 h-10 flex items-center justify-center text-white transition-all opacity-0 group-hover:opacity-100 disabled:opacity-0 disabled:cursor-not-allowed" aria-label="Scroll left">
-<span class="material-symbols-outlined text-lg">chevron_left</span>
-</button>
-<div class="clients-slider-container overflow-x-auto scrollbar-hide scroll-smooth" style="scrollbar-width: none; -ms-overflow-style: none; padding: 0 50px;">
-<div class="flex gap-6 pb-4" style="width: max-content;">
-<div class="flex-shrink-0 w-80 group relative overflow-hidden rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 transition-all p-1 card-hover-effect">
-<div class="aspect-video w-full bg-cover bg-center rounded-lg opacity-60 group-hover:opacity-100 transition-opacity" style='background-image: url("./assets/images/zplay-logo.png"); background-size: contain; background-repeat: no-repeat; background-position: center; background-color: #1a1f36;'></div>
-<div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent flex flex-col justify-end p-4">
-<p class="text-white font-bold text-lg">ZPlay</p>
-<p class="text-primary text-xs font-medium uppercase tracking-wider">Senior Software Engineer (Games)</p>
-</div>
-</div>
-<div class="flex-shrink-0 w-80 group relative overflow-hidden rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 transition-all p-1 card-hover-effect">
-<div class="aspect-video w-full bg-cover bg-center rounded-lg opacity-60 group-hover:opacity-100 transition-opacity" style='background-image: url("./assets/images/mood-games-logo.png"); background-size: contain; background-repeat: no-repeat; background-position: center; background-color: #1a1f36;'></div>
-<div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent flex flex-col justify-end p-4">
-<p class="text-white font-bold text-lg">Mood Games</p>
-<p class="text-primary text-xs font-medium uppercase tracking-wider">Software Engineer (Games)</p>
-</div>
-</div>
-<div class="flex-shrink-0 w-80 group relative overflow-hidden rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 transition-all p-1 card-hover-effect">
-<div class="aspect-video w-full bg-cover bg-center rounded-lg opacity-60 group-hover:opacity-100 transition-opacity" style='background-image: url("./assets/images/geniteam1.png"); background-size: contain; background-repeat: no-repeat; background-position: center; background-color: #1a1f36;'></div>
-<div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent flex flex-col justify-end p-4">
-<p class="text-white font-bold text-lg">GeniTeam</p>
-<p class="text-primary text-xs font-medium uppercase tracking-wider">Software Engineer (Games)</p>
-</div>
-</div>
-<div class="flex-shrink-0 w-80 group relative overflow-hidden rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 transition-all p-1 card-hover-effect">
-<div class="aspect-video w-full bg-cover bg-center rounded-lg opacity-60 group-hover:opacity-100 transition-opacity" style='background-image: url("./assets/images/sablostudio1.jpg"); background-size: contain; background-repeat: no-repeat; background-position: center; background-color: #1a1f36;'></div>
-<div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent flex flex-col justify-end p-4">
-<p class="text-white font-bold text-lg">Sablo Studio</p>
-<p class="text-primary text-xs font-medium uppercase tracking-wider">Software Engineer (Games)</p>
-</div>
-</div>
-<div class="flex-shrink-0 w-80 group relative overflow-hidden rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 transition-all p-1 card-hover-effect">
-<div class="aspect-video w-full bg-cover bg-center rounded-lg opacity-60 group-hover:opacity-100 transition-opacity" style='background-image: url("./assets/images/occess.jpeg"); background-size: contain; background-repeat: no-repeat; background-position: center; background-color: #1a1f36;'></div>
-<div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent flex flex-col justify-end p-4">
-<p class="text-white font-bold text-lg">The OCCESS Games Studio</p>
-<p class="text-primary text-xs font-medium uppercase tracking-wider">Software Engineer (Games)</p>
-</div>
-</div>
-</div>
-</div>
-<button class="clients-slider-nav clients-slider-right absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-surface-dark/90 hover:bg-surface-dark border border-gray-700 rounded-full w-10 h-10 flex items-center justify-center text-white transition-all opacity-0 group-hover:opacity-100 disabled:opacity-0 disabled:cursor-not-allowed" aria-label="Scroll right">
-<span class="material-symbols-outlined text-lg">chevron_right</span>
-</button>
-</div>
-</div>
-</section>
-
-<!-- Projects Section -->
-<section class="py-20 px-4 md:px-10 lg:px-20 w-full max-w-[1440px] mx-auto bg-background-dark" id="work">
-<div class="flex flex-col gap-12">
-<div>
-<h2 class="text-white text-3xl font-bold tracking-tight mb-2">My Quests</h2>
-<p class="text-gray-400 max-w-lg">A selection of games, applications, and technical projects.</p>
-</div>
-
-<!-- AAA Titles Row -->
-<div class="flex flex-col gap-4">
-<div class="flex items-center justify-between">
-<h3 class="text-xl font-bold text-white">AAA Titles <span class="text-gray-400 font-normal text-base" id="aaa-count">(0)</span></h3>
-</div>
-<div class="relative group">
-<button class="slider-nav-btn slider-nav-left absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-surface-dark/90 hover:bg-surface-dark border border-gray-700 rounded-full w-10 h-10 flex items-center justify-center text-white transition-all opacity-0 group-hover:opacity-100 disabled:opacity-0 disabled:cursor-not-allowed" aria-label="Scroll left" data-category="AAA Titles">
-<span class="material-symbols-outlined text-lg">chevron_left</span>
-</button>
-<div class="slider-container overflow-x-auto scrollbar-hide scroll-smooth" data-category="AAA Titles" style="scrollbar-width: none; -ms-overflow-style: none; padding: 0 50px;">
-<div class="flex gap-6 pb-4" style="width: max-content;">
-<!-- AAA Titles projects will be loaded here -->
-</div>
-</div>
-<button class="slider-nav-btn slider-nav-right absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-surface-dark/90 hover:bg-surface-dark border border-gray-700 rounded-full w-10 h-10 flex items-center justify-center text-white transition-all opacity-0 group-hover:opacity-100 disabled:opacity-0 disabled:cursor-not-allowed" aria-label="Scroll right" data-category="AAA Titles">
-<span class="material-symbols-outlined text-lg">chevron_right</span>
-</button>
-</div>
-</div>
-
-<!-- Mobile Row -->
-<div class="flex flex-col gap-4">
-<div class="flex items-center justify-between">
-<h3 class="text-xl font-bold text-white">Mobile <span class="text-gray-400 font-normal text-base" id="mobile-count">(0)</span></h3>
-</div>
-<div class="relative group">
-<button class="slider-nav-btn slider-nav-left absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-surface-dark/90 hover:bg-surface-dark border border-gray-700 rounded-full w-10 h-10 flex items-center justify-center text-white transition-all opacity-0 group-hover:opacity-100 disabled:opacity-0 disabled:cursor-not-allowed" aria-label="Scroll left" data-category="Mobile">
-<span class="material-symbols-outlined text-lg">chevron_left</span>
-</button>
-<div class="slider-container overflow-x-auto scrollbar-hide scroll-smooth" data-category="Mobile" style="scrollbar-width: none; -ms-overflow-style: none; padding: 0 50px;">
-<div class="flex gap-6 pb-4" style="width: max-content;">
-<!-- Mobile projects will be loaded here -->
-</div>
-</div>
-<button class="slider-nav-btn slider-nav-right absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-surface-dark/90 hover:bg-surface-dark border border-gray-700 rounded-full w-10 h-10 flex items-center justify-center text-white transition-all opacity-0 group-hover:opacity-100 disabled:opacity-0 disabled:cursor-not-allowed" aria-label="Scroll right" data-category="Mobile">
-<span class="material-symbols-outlined text-lg">chevron_right</span>
-</button>
-</div>
-</div>
-
-<!-- AI/ML Row -->
-<div class="flex flex-col gap-4">
-<div class="flex items-center justify-between">
-<h3 class="text-xl font-bold text-white">AI/ML <span class="text-gray-400 font-normal text-base" id="aiml-count">(0)</span></h3>
-</div>
-<div class="relative group">
-<button class="slider-nav-btn slider-nav-left absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-surface-dark/90 hover:bg-surface-dark border border-gray-700 rounded-full w-10 h-10 flex items-center justify-center text-white transition-all opacity-0 group-hover:opacity-100 disabled:opacity-0 disabled:cursor-not-allowed" aria-label="Scroll left" data-category="AI/ML">
-<span class="material-symbols-outlined text-lg">chevron_left</span>
-</button>
-<div class="slider-container overflow-x-auto scrollbar-hide scroll-smooth" data-category="AI/ML" style="scrollbar-width: none; -ms-overflow-style: none; padding: 0 50px;">
-<div class="flex gap-6 pb-4" style="width: max-content;">
-<!-- AI/ML projects will be loaded here -->
-</div>
-</div>
-<button class="slider-nav-btn slider-nav-right absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-surface-dark/90 hover:bg-surface-dark border border-gray-700 rounded-full w-10 h-10 flex items-center justify-center text-white transition-all opacity-0 group-hover:opacity-100 disabled:opacity-0 disabled:cursor-not-allowed" aria-label="Scroll right" data-category="AI/ML">
-<span class="material-symbols-outlined text-lg">chevron_right</span>
-</button>
-</div>
-</div>
-
-</div>
-</section>
-
-<!-- Skills Section -->
-<section class="py-20 px-4 md:px-10 lg:px-20 bg-surface-dark/30 border-t border-[#272a3a]" id="skills">
-<div class="max-w-6xl mx-auto">
-<div class="text-center mb-12">
-<h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Toolbox</h2>
-<p class="text-gray-400 text-lg">Technologies and tools I use to build amazing games.</p>
-</div>
-
-<!-- Favourite Tools Slider -->
-<div class="mb-16">
-<h3 class="text-2xl font-bold text-white mb-6 text-center">Favourite Tools</h3>
-<div class="relative group">
-<button class="tools-slider-nav tools-slider-left absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-surface-dark/90 hover:bg-surface-dark border border-gray-700 rounded-full w-10 h-10 flex items-center justify-center text-white transition-all opacity-0 group-hover:opacity-100 disabled:opacity-0 disabled:cursor-not-allowed" aria-label="Scroll left">
-<span class="material-symbols-outlined text-lg">chevron_left</span>
-</button>
-<div class="tools-slider-container overflow-x-auto scrollbar-hide scroll-smooth" style="scrollbar-width: none; -ms-overflow-style: none; padding: 0 50px;">
-<div class="flex gap-4 pb-4" style="width: max-content;" id="tools-list">
-<a href="https://unity.com" target="_blank" rel="noopener" class="flex-shrink-0 w-24 h-24 rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.15)] transition-all flex items-center justify-center p-3 card-hover-effect">
-<img src="./assets/images/unity-logo.png" alt="Unity" class="w-full h-full object-contain"/>
-</a>
-<a href="https://www.unrealengine.com" target="_blank" rel="noopener" class="flex-shrink-0 w-24 h-24 rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.15)] transition-all flex items-center justify-center p-3 card-hover-effect">
-<img src="./assets/images/unrealengine1.png" alt="Unreal Engine" class="w-full h-full object-contain"/>
-</a>
-<a href="https://dotnet.microsoft.com/languages/csharp" target="_blank" rel="noopener" class="flex-shrink-0 w-24 h-24 rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.15)] transition-all flex items-center justify-center p-3 card-hover-effect">
-<img src="./assets/images/csharp-logo.png" alt="C#" class="w-full h-full object-contain"/>
-</a>
-<a href="https://isocpp.org" target="_blank" rel="noopener" class="flex-shrink-0 w-24 h-24 rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.15)] transition-all flex items-center justify-center p-3 card-hover-effect">
-<img src="./assets/images/cpp-logo.png" alt="C++" class="w-full h-full object-contain"/>
-</a>
-<a href="https://www.python.org" target="_blank" rel="noopener" class="flex-shrink-0 w-24 h-24 rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.15)] transition-all flex items-center justify-center p-3 card-hover-effect">
-<img src="./assets/images/python-logo1.png" alt="Python" class="w-full h-full object-contain"/>
-</a>
-<a href="https://www.r-project.org" target="_blank" rel="noopener" class="flex-shrink-0 w-24 h-24 rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.15)] transition-all flex items-center justify-center p-3 card-hover-effect">
-<img src="./assets/images/r-logo.png" alt="R" class="w-full h-full object-contain"/>
-</a>
-<a href="https://www.tableau.com" target="_blank" rel="noopener" class="flex-shrink-0 w-24 h-24 rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.15)] transition-all flex items-center justify-center p-3 card-hover-effect">
-<img src="./assets/images/tableau-logo.png" alt="Tableau" class="w-full h-full object-contain"/>
-</a>
-<a href="https://www.java.com" target="_blank" rel="noopener" class="flex-shrink-0 w-24 h-24 rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.15)] transition-all flex items-center justify-center p-3 card-hover-effect">
-<img src="./assets/images/java-logo.png" alt="Java" class="w-full h-full object-contain"/>
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener" class="flex-shrink-0 w-24 h-24 rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.15)] transition-all flex items-center justify-center p-3 card-hover-effect">
-<img src="./assets/images/javascript-logo.png" alt="JavaScript" class="w-full h-full object-contain"/>
-</a>
-<a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noopener" class="flex-shrink-0 w-24 h-24 rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.15)] transition-all flex items-center justify-center p-3 card-hover-effect">
-<img src="./assets/images/sql-logo.png" alt="SQL" class="w-full h-full object-contain"/>
-</a>
-<a href="https://www.blender.org" target="_blank" rel="noopener" class="flex-shrink-0 w-24 h-24 rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.15)] transition-all flex items-center justify-center p-3 card-hover-effect">
-<img src="./assets/images/blender-logo.png" alt="Blender" class="w-full h-full object-contain"/>
-</a>
-<a href="https://www.atlassian.com/software/jira" target="_blank" rel="noopener" class="flex-shrink-0 w-24 h-24 rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.15)] transition-all flex items-center justify-center p-3 card-hover-effect">
-<img src="./assets/images/jira-logo.png" alt="Jira" class="w-full h-full object-contain"/>
-</a>
-<a href="https://trello.com" target="_blank" rel="noopener" class="flex-shrink-0 w-24 h-24 rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.15)] transition-all flex items-center justify-center p-3 card-hover-effect">
-<img src="./assets/images/trello-logo.png" alt="Trello" class="w-full h-full object-contain"/>
-</a>
-<a href="https://powerbi.microsoft.com" target="_blank" rel="noopener" class="flex-shrink-0 w-24 h-24 rounded-xl bg-surface-dark border border-gray-800 hover:border-primary/50 hover:shadow-[0_0_18px_rgba(0,215,253,0.15)] transition-all flex items-center justify-center p-3 card-hover-effect">
-<img src="./assets/images/powerbi-logo.png" alt="Power BI" class="w-full h-full object-contain"/>
-</a>
-</div>
-</div>
-<button class="tools-slider-nav tools-slider-right absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-surface-dark/90 hover:bg-surface-dark border border-gray-700 rounded-full w-10 h-10 flex items-center justify-center text-white transition-all opacity-0 group-hover:opacity-100 disabled:opacity-0 disabled:cursor-not-allowed" aria-label="Scroll right">
-<span class="material-symbols-outlined text-lg">chevron_right</span>
-</button>
-</div>
-</div>
-
-<div class="skills-panel-container relative">
-<div id="skills-panel" class="skills-panel overflow-y-auto">
-<div class="grid grid-cols-1 md:grid-cols-2 gap-6 pb-8">
-<div class="rounded-2xl bg-surface-dark border border-gray-800 p-6 card-hover-effect">
-<h3 class="text-white font-bold text-xl mb-2 flex items-center gap-2">
-<span class="material-symbols-outlined text-primary text-2xl">architecture</span>
-Core Engineering
-</h3>
-<p class="text-gray-400 text-sm mb-4">Building robust, maintainable systems that scale</p>
-<ul class="space-y-2 text-gray-300 text-sm leading-relaxed">
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Designing modular architectures that support long-term growth and team collaboration</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Writing clean, testable code with clear separation of concerns</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Owning and evolving large codebases with confidence and clarity</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Systematically reducing technical debt while maintaining feature velocity</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Debugging complex issues across systems and platforms</span></li>
-</ul>
-</div>
-<div class="rounded-2xl bg-surface-dark border border-gray-800 p-6 card-hover-effect">
-<h3 class="text-white font-bold text-xl mb-2 flex items-center gap-2">
-<span class="material-symbols-outlined text-primary text-2xl">sports_esports</span>
-Gameplay & 3D Systems
-</h3>
-<p class="text-gray-400 text-sm mb-4">Creating responsive, immersive player experiences</p>
-<ul class="space-y-2 text-gray-300 text-sm leading-relaxed">
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Designing gameplay systems that feel responsive and intuitive</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Building real-time 3D interactions with precise spatial calculations</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Implementing physics-driven mechanics that enhance player agency</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Working with transforms, vectors, and spatial logic for accurate behaviors</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Creating custom controllers and movement systems tailored to game feel</span></li>
-</ul>
-</div>
-<div class="rounded-2xl bg-surface-dark border border-gray-800 p-6 card-hover-effect">
-<h3 class="text-white font-bold text-xl mb-2 flex items-center gap-2">
-<span class="material-symbols-outlined text-primary text-2xl">speed</span>
-Performance & Optimisation
-</h3>
-<p class="text-gray-400 text-sm mb-4">Delivering smooth experiences across all devices</p>
-<ul class="space-y-2 text-gray-300 text-sm leading-relaxed">
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Optimizing frame times and memory usage for consistent performance</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Profiling CPU and GPU bottlenecks to identify optimization opportunities</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Tuning rendering pipelines for maximum visual quality at target framerates</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Adapting games for low-end devices without compromising core experience</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Ensuring smooth 60+ FPS delivery across target platforms</span></li>
-</ul>
-</div>
-<div class="rounded-2xl bg-surface-dark border border-gray-800 p-6 card-hover-effect">
-<h3 class="text-white font-bold text-xl mb-2 flex items-center gap-2">
-<span class="material-symbols-outlined text-primary text-2xl">palette</span>
-Graphics & Rendering
-</h3>
-<p class="text-gray-400 text-sm mb-4">Balancing visual quality with performance constraints</p>
-<ul class="space-y-2 text-gray-300 text-sm leading-relaxed">
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Optimizing rendering pipelines for efficiency and visual impact</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Creating shader-based visual effects that enhance atmosphere</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Balancing visual fidelity with performance targets</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Supporting both stylised and realistic rendering approaches</span></li>
-</ul>
-</div>
-<div class="rounded-2xl bg-surface-dark border border-gray-800 p-6 card-hover-effect">
-<h3 class="text-white font-bold text-xl mb-2 flex items-center gap-2">
-<span class="material-symbols-outlined text-primary text-2xl">cloud</span>
-Cloud & Live Systems
-</h3>
-<p class="text-gray-400 text-sm mb-4">Enabling dynamic content and live game updates</p>
-<ul class="space-y-2 text-gray-300 text-sm leading-relaxed">
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Building live configuration systems for runtime game adjustments</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Implementing remote content delivery pipelines</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Designing cloud-backed systems for dynamic game features</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Enabling runtime feature control without client updates</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Architecting service-driven game systems for scalability</span></li>
-</ul>
-</div>
-<div class="rounded-2xl bg-surface-dark border border-gray-800 p-6 card-hover-effect">
-<h3 class="text-white font-bold text-xl mb-2 flex items-center gap-2">
-<span class="material-symbols-outlined text-primary text-2xl">psychology</span>
-AI & Data Systems
-</h3>
-<p class="text-gray-400 text-sm mb-4">Leveraging AI to create intelligent game experiences</p>
-<ul class="space-y-2 text-gray-300 text-sm leading-relaxed">
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Building AI-driven gameplay systems that adapt to player behavior</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Integrating generative AI for dynamic content creation</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Analyzing player behavior to inform design decisions</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Creating intelligent content systems that enhance replayability</span></li>
-</ul>
-</div>
-<div class="rounded-2xl bg-surface-dark border border-gray-800 p-6 card-hover-effect md:col-start-1 md:col-end-3 md:max-w-md md:mx-auto">
-<h3 class="text-white font-bold text-xl mb-2 flex items-center gap-2">
-<span class="material-symbols-outlined text-primary text-2xl">groups</span>
-Production & Collaboration
-</h3>
-<p class="text-gray-400 text-sm mb-4">Shipping quality games through effective teamwork</p>
-<ul class="space-y-2 text-gray-300 text-sm leading-relaxed">
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Shipping games across Mobile, PC, and Web platforms</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Working in Agile environments with iterative development cycles</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Owning features end-to-end from design to deployment</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Collaborating across disciplines to deliver cohesive experiences</span></li>
-<li class="flex items-start gap-2"><span class="text-primary mt-1">•</span><span>Mentoring engineers and conducting code reviews</span></li>
-</ul>
-</div>
-</div>
-<div class="skills-scroll-hint absolute bottom-0 left-0 right-0 h-16 bg-gradient-to-t from-surface-dark/30 to-transparent pointer-events-none flex items-end justify-center pb-2">
-<span class="text-gray-500 text-xs flex items-center gap-1">
-<span class="material-symbols-outlined text-sm">keyboard_arrow_down</span>
-Scroll for more
-</span>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Experience Timeline Section -->
-<section class="py-20 px-4 md:px-10 bg-surface-dark/30 border-t border-[#272a3a]" id="career">
-<div class="max-w-4xl mx-auto">
-<h2 class="text-3xl font-bold text-white mb-12 text-center">Experience</h2>
-<div class="relative pl-8 md:pl-0">
-<div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-gradient-to-b from-primary via-gray-700 to-transparent -translate-x-1/2"></div>
-<div class="md:hidden absolute left-4 top-0 bottom-0 w-px bg-gray-700"></div>
-<div class="relative flex flex-col md:flex-row items-center justify-between mb-16 group">
-<div class="order-1 md:w-5/12 text-left md:text-right md:pr-10 mb-4 md:mb-0">
-<h3 class="text-xl font-bold text-white group-hover:text-primary transition-colors">Senior Software Engineer (Games)</h3>
-    <p class="text-gray-400 text-sm mb-2">Zplay • May 2022 - Present</p>
-    <ul class="text-gray-500 text-sm space-y-1.5 list-none">
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Built remote level delivery pipeline enabling live content updates without client redeployment</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Created internal SDK standardizing shared services and cloud integrations across multiple projects</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Developed custom level editors reducing content creation iteration time</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Implemented cloud-backed data storage systems supporting dynamic configuration and live events</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Optimized rendering and memory usage achieving consistent performance across desktop, mobile, and WebGL</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Designed modular systems using OOP principles enabling long-term maintainability</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Mentored junior engineers and established code review practices improving team velocity</span></li>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><i></i>ahmed.arshad</a>
+    <ul>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
-</div>
-<div class="order-1 absolute left-0 md:static z-10 flex items-center justify-center w-8 h-8 rounded-full bg-surface-dark border-2 border-primary shadow-[0_0_15px_rgba(0,215,253,0.5)] transform -translate-x-1/2 md:translate-x-0">
-<div class="w-2 h-2 rounded-full bg-white"></div>
-</div>
-<div class="order-1 md:w-5/12 md:pl-10"></div>
-</div>
-<div class="relative flex flex-col md:flex-row items-center justify-between mb-16 group">
-<div class="order-1 md:w-5/12"></div>
-<div class="order-1 absolute left-0 md:static z-10 flex items-center justify-center w-8 h-8 rounded-full bg-surface-dark border-2 border-gray-600 group-hover:border-primary transition-colors transform -translate-x-1/2 md:translate-x-0">
-<div class="w-2 h-2 rounded-full bg-gray-400 group-hover:bg-white transition-colors"></div>
-</div>
-<div class="order-1 md:w-5/12 text-left md:pl-10 mb-4 md:mb-0">
-    <h3 class="text-xl font-bold text-white group-hover:text-primary transition-colors">Software Engineer</h3>
-    <p class="text-gray-400 text-sm mb-2">Mood Games OU • Jul 2021 - May 2022</p>
-    <ul class="text-gray-500 text-sm space-y-1.5 list-none">
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Developed physics-driven gameplay systems with precise vector mathematics for accurate movement</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Built interactive prototypes demonstrating core mechanics and gameplay loops</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Optimized spatial calculations improving simulation stability and responsiveness</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Refactored existing systems enhancing performance and scalability</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Collaborated with design and art teams ensuring technical and visual consistency</span></li>
-    </ul>
-</div>
-</div>
-<div class="relative flex flex-col md:flex-row items-center justify-between mb-16 group">
-<div class="order-1 md:w-5/12 text-left md:text-right md:pr-10 mb-4 md:mb-0">
-    <h3 class="text-xl font-bold text-white group-hover:text-primary transition-colors">Software Engineer</h3>
-    <p class="text-gray-400 text-sm mb-2">GeniTeam Solutions • Sep 2020 - Jul 2021</p>
-    <ul class="text-gray-500 text-sm space-y-1.5 list-none">
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Built interactive 3D applications with focus on user experience and performance</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Developed rapid prototypes validating gameplay concepts and technical feasibility</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Integrated third-party SDKs and services expanding platform capabilities</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Gained experience with Unreal Engine and C++ expanding technical toolkit</span></li>
-    </ul>
-</div>
-<div class="order-1 absolute left-0 md:static z-10 flex items-center justify-center w-8 h-8 rounded-full bg-surface-dark border-2 border-gray-600 group-hover:border-primary transition-colors transform -translate-x-1/2 md:translate-x-0">
-<div class="w-2 h-2 rounded-full bg-gray-400 group-hover:bg-white transition-colors"></div>
-</div>
-<div class="order-1 md:w-5/12 md:pl-10"></div>
-</div>
-<div class="relative flex flex-col md:flex-row items-center justify-between group">
-<div class="order-1 md:w-5/12"></div>
-<div class="order-1 absolute left-0 md:static z-10 flex items-center justify-center w-8 h-8 rounded-full bg-surface-dark border-2 border-gray-600 group-hover:border-primary transition-colors transform -translate-x-1/2 md:translate-x-0">
-<div class="w-2 h-2 rounded-full bg-gray-400 group-hover:bg-white transition-colors"></div>
-</div>
-<div class="order-1 md:w-5/12 text-left md:pl-10 mb-4 md:mb-0">
-    <h3 class="text-xl font-bold text-white group-hover:text-primary transition-colors">Software Engineer</h3>
-    <p class="text-gray-400 text-sm mb-2">Sablo Studio • Jan 2019 - Aug 2020</p>
-    <ul class="text-gray-500 text-sm space-y-1.5 list-none">
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Engineered real-time 3D features delivering responsive gameplay experiences</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Built reusable code modules improving development efficiency across projects</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Optimized asset pipelines reducing build times and memory footprint</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Tuned rendering performance achieving target framerates on target devices</span></li>
-    </ul>
-</div>
+    <a class="btn" href="./assets/cv/AhmedArshad.pdf" target="_blank" rel="noopener">Résumé <span class="arr">↗</span></a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<div class="wrap hero">
+  <div class="status mono">
+    <span><span class="dot"></span>Engineering at Newton Byte</span>
+    <span>Tutoring at Murdoch University</span>
+    <span>Perth, WA</span>
+  </div>
+  <h1>Games, systems, and the <em>tools</em> behind&nbsp;them.</h1>
+  <div class="hero-grid">
+    <div>
+      <p class="lede">Software engineer and game developer with <strong>nearly 10 years</strong> in Unity and C#. I build gameplay systems, internal tools, backend services and performance fixes for <strong>live mobile titles</strong>, and I tutor at Murdoch University, where I also finished a Master of IT in AI &amp; Data Science.</p>
+      <div class="cta">
+        <a class="btn" href="#work">See the work <span class="arr">→</span></a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <figure class="portrait" style="margin:0">
+      <img src="./assets/images/my-profile.jpg" width="1119" height="996" alt="Portrait of Ahmed Arshad" fetchpriority="high">
+      <figcaption>Ahmed Arshad</figcaption>
+    </figure>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>~10</b><span class="mono">Years in Unity / C#</span></div>
+    <div class="stat"><b>6</b><span class="mono">Studios &amp; teams</span></div>
+    <div class="stat"><b>2</b><span class="mono">Studios founded</span></div>
+    <div class="stat"><b>3</b><span class="mono">University units taught</span></div>
+  </div>
 </div>
 
-<div class="relative flex flex-col md:flex-row items-center justify-between mb-16 group">
-<div class="order-1 md:w-5/12 text-left md:text-right md:pr-10 mb-4 md:mb-0">
-    <h3 class="text-xl font-bold text-white group-hover:text-primary transition-colors">Software Developer</h3>
-    <p class="text-gray-400 text-sm mb-2">The OCCESS Games Studio • May 2017 - Jan 2019</p>
-    <ul class="text-gray-500 text-sm space-y-1.5 list-none">
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Developed interactive game applications with focus on player engagement</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Debugged and resolved cross-device compatibility issues ensuring consistent experience</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Established profiling workflows identifying performance bottlenecks early</span></li>
-    <li class="flex items-start gap-2"><span class="text-primary mt-0.5">•</span><span>Applied clean coding principles creating maintainable and readable code</span></li>
-    </ul>
-</div>
-<div class="order-1 absolute left-0 md:static z-10 flex items-center justify-center w-8 h-8 rounded-full bg-surface-dark border-2 border-gray-600 group-hover:border-primary transition-colors transform -translate-x-1/2 md:translate-x-0">
-<div class="w-2 h-2 rounded-full bg-gray-400 group-hover:bg-white transition-colors"></div>
-</div>
-<div class="order-1 md:w-5/12 md:pl-10"></div>
-</div>
-
-</div>
-</div>
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about">
+    <span class="mono">About</span>
+    <div class="reveal">
+      <p>I make games run well on the phones people actually own. Most of my work is the part players never see: gameplay and physics code, build pipelines, level editors, and the crash that only happens on a cheap Android.</p>
+      <p class="small">Over nearly ten years I've worked with six teams, mostly remote, and started two studios of my own. I mentor junior developers, tutor Unity and Python at Murdoch, and spend spare time on AI projects that feed back into games: dialogue NPCs, adaptive difficulty, reinforcement learning. AeroTalon, further down, is what I built when I got curious about something outside games.</p>
+    </div>
+  </div>
 </section>
 
+<!-- WORK -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head"><span class="mono">01 / Selected work</span><h2>What I’ve <em>built</em>.</h2></div>
 
-<!-- Contact Section - "Press Start" vibe -->
-<section class="py-24 px-4 bg-surface-dark border-t border-[#272a3a]" id="contact">
-<div class="max-w-6xl mx-auto">
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-<div class="flex flex-col justify-center">
-    <h2 class="text-4xl md:text-5xl font-bold text-white mb-6">Let's Build Something Epic</h2>
-    <p class="text-gray-400 text-lg mb-8">
-    I'm open to exciting game development opportunities and collaborations. If you have a project in mind, let's connect and build something amazing together.
-    </p>
-<div class="space-y-4">
-<div class="flex items-center gap-3">
-<span class="material-symbols-outlined text-primary">mail</span>
-<a href="mailto:contact@ahmedarshad.me" class="text-white hover:text-primary transition-colors">contact@ahmedarshad.me</a>
-</div>
-<div class="flex items-center gap-3">
-<span class="material-symbols-outlined text-primary">location_on</span>
-<span class="text-gray-400">Perth, WA, Australia</span>
-</div>
-</div>
-<div class="flex gap-6 mt-8">
-<a class="flex items-center justify-center w-12 h-12 rounded-full bg-gray-800 hover:bg-primary text-gray-400 hover:text-white transition-all" href="https://www.linkedin.com/in/ahmedarsh/" target="_blank" aria-label="LinkedIn">
-<svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path></svg>
-</a>
-<a class="flex items-center justify-center w-12 h-12 rounded-full bg-gray-800 hover:bg-primary text-gray-400 hover:text-white transition-all" href="https://github.com/ahmedarsh/" target="_blank" aria-label="GitHub">
-<svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"></path></svg>
-</a>
-    <button class="flex items-center justify-center w-12 h-12 rounded-full bg-gray-800 hover:bg-primary text-gray-400 hover:text-white transition-all" id="call-btn" aria-label="Call">
-    <span class="material-symbols-outlined text-xl">call</span>
-    </button>
-</div>
-</div>
-<div class="rounded-2xl bg-surface-dark border border-gray-800 p-8">
-<h3 class="text-2xl font-bold text-white mb-6">Get In Touch</h3>
-<form action="https://formspree.io/f/mjkrqoaj" method="POST" class="space-y-6" id="contact-form">
-<div>
-<label for="name" class="block text-sm font-medium text-gray-300 mb-2">Name</label>
-<input type="text" id="name" name="name" required class="w-full px-4 py-3 rounded-lg bg-background-dark border border-gray-700 text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors" placeholder="Your name"/>
-</div>
-<div>
-<label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email</label>
-<input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg bg-background-dark border border-gray-700 text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors" placeholder="your.email@example.com"/>
-</div>
-<div>
-<label for="project-type" class="block text-sm font-medium text-gray-300 mb-2">Project Type</label>
-<select id="project-type" name="project-type" class="w-full px-4 py-3 rounded-lg bg-background-dark border border-gray-700 text-white focus:outline-none focus:border-primary transition-colors">
-<option value="">Select a type</option>
-<option value="game-development">Game Development</option>
-<option value="consulting">Consulting</option>
-<option value="collaboration">Collaboration</option>
-<option value="other">Other</option>
-</select>
-</div>
-<div>
-<label for="message" class="block text-sm font-medium text-gray-300 mb-2">Message</label>
-<textarea id="message" name="message" rows="5" required class="w-full px-4 py-3 rounded-lg bg-background-dark border border-gray-700 text-white placeholder-gray-500 focus:outline-none focus:border-primary transition-colors resize-none" placeholder="Tell me about your project..."></textarea>
-</div>
-<button type="submit" data-form-btn disabled class="w-full flex items-center justify-center gap-2 bg-primary hover:bg-primary-dark text-white text-lg font-bold px-8 py-4 rounded-lg shadow-xl shadow-primary/30 hover:scale-105 transition-all disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100">
-<span class="material-symbols-outlined">send</span>
-    Start the Conversation
-</button>
-<p class="text-xs text-gray-500 text-center mt-4">
-<!-- Form uses Formspree. To use Netlify Forms, replace action with your Netlify form endpoint -->
-</p>
-</form>
-</div>
-</div>
-</div>
+    <div class="sub"><h3>Flagship titles <span class="cnt">(4)</span></h3><span class="mono">Steam · iOS · Android</span></div><div class="feats reveal"><article class="fcard"><div class="media"><img src="./assets/images/teacher.png" alt="Scary Teacher 3D artwork" width="640" height="400" loading="lazy"><video muted loop playsinline preload="none" data-src="./assets/videos/video1.mp4" aria-hidden="true" tabindex="-1"></video></div><div class="finfo"><span class="mono">01 · AAA Titles · Steam · iOS · Android</span><h4>Scary Teacher 3D</h4><p>Steam-based 3D adventure game featuring interactive gameplay with a unique teacher character and immersive environments.</p><div class="acts"><button type="button" class="act vid" data-src="./assets/videos/video1.mp4" data-title="Scary Teacher 3D">▶ Video</button><a class="act" href="https://play.google.com/store/apps/details?id=com.zakg.scaryteacher.hellgame&amp;hl=en" target="_blank" rel="noopener">Google Play</a><a class="act" href="https://store.steampowered.com/app/971470/Scary_Teacher_3D/" target="_blank" rel="noopener">Steam</a><a class="act" href="https://apps.apple.com/us/app/scary-teacher-3d/id1250783151" target="_blank" rel="noopener">App Store</a></div></div></article><article class="fcard"><div class="media"><img src="./assets/images/amilia.jpg" alt="Amelie And The Lost Spirit artwork" width="640" height="400" loading="lazy"><video muted loop playsinline preload="none" data-src="./assets/videos/video2.mp4" aria-hidden="true" tabindex="-1"></video></div><div class="finfo"><span class="mono">02 · AAA Titles · Steam · Android</span><h4>Amelie And The Lost Spirit</h4><p>Steam adventure game with captivating storytelling and exploration mechanics in a mystical world.</p><div class="acts"><button type="button" class="act vid" data-src="./assets/videos/video2.mp4" data-title="Amelie And The Lost Spirit">▶ Video</button><a class="act" href="https://play.google.com/store/apps/details?id=com.zakg.scaryteacher.escape.games&amp;hl=en_AU" target="_blank" rel="noopener">Google Play</a><a class="act" href="https://store.steampowered.com/app/2848950/Amelie_And_The_Lost_Spirit/" target="_blank" rel="noopener">Steam</a></div></div></article><article class="fcard"><div class="media"><img src="./assets/images/car.png" alt="Real Highway Car Racing Game artwork" width="640" height="400" loading="lazy"><video muted loop playsinline preload="none" data-src="./assets/videos/video4.mp4" aria-hidden="true" tabindex="-1"></video></div><div class="finfo"><span class="mono">03 · AAA Titles · Android</span><h4>Real Highway Car Racing Game</h4><p>High-speed car racing game with luxury cars, multiple game modes, and stunning 3D environments. Features traffic rush, challenges, time trials, and police chase modes.</p><div class="acts"><button type="button" class="act vid" data-src="./assets/videos/video4.mp4" data-title="Real Highway Car Racing Game">▶ Video</button><a class="act" href="https://play.google.com/store/apps/details?id=com.gamexis.racing.ferocity.apps&amp;hl=en_US" target="_blank" rel="noopener">Google Play</a></div></div></article><article class="fcard"><div class="media"><img src="./assets/images/sniper.png" alt="Sniper Shooter Mission Games artwork" width="640" height="400" loading="lazy"><video muted loop playsinline preload="none" data-src="./assets/videos/video5.mp4" aria-hidden="true" tabindex="-1"></video></div><div class="finfo"><span class="mono">04 · AAA Titles · Android</span><h4>Sniper Shooter Mission Games</h4><p>Sniper shooting mission game with precision targeting mechanics and challenging mission-based gameplay.</p><div class="acts"><button type="button" class="act vid" data-src="./assets/videos/video5.mp4" data-title="Sniper Shooter Mission Games">▶ Video</button><a class="act" href="https://play.google.com/store/apps/details?id=com.lf.sniper.gun.shooter.free.apps" target="_blank" rel="noopener">Google Play</a></div></div></article></div><div class="sub"><h3>All shipped titles <span class="cnt" id="acount">(26)</span></h3><span class="mono">Scroll → · hover for details</span></div><div class="filters" role="group" aria-label="Filter titles"><button type="button" class="f on" data-f="all">All</button><button type="button" class="f" data-f="aaa">AAA</button><button type="button" class="f" data-f="mobile">Mobile</button><button type="button" class="f" data-f="steam">Steam</button><button type="button" class="f" data-f="ios">App Store</button><button type="button" class="f" data-f="playstore">Google Play</button></div><div class="rail-wrap"><button type="button" class="rail-btn prev" aria-label="Scroll left" disabled>←</button><ul class="rail" tabindex="0" aria-label="All shipped titles"><li class="pcard" data-cat="aaa" data-stores="playstore"><div class="pmedia"><img src="./assets/images/krate.png" alt="Kung Fu Karate Boxing Games 3D artwork" width="260" height="260" loading="lazy"><video muted loop playsinline preload="none" data-src="./assets/videos/video6.mp4" aria-hidden="true" tabindex="-1"></video><div class="pover"><p>Epic kung fu fighting game with 17 skilled fighters, 12 diverse zones, and PVP battles. Features unique abilities, dynamic weather conditions, and intense martial arts combat mechanics.</p><div class="acts"><button type="button" class="act vid" data-src="./assets/videos/video6.mp4" data-title="Kung Fu Karate Boxing Games 3D">▶ Video</button><a class="act" href="https://play.google.com/store/apps/details?id=com.gxs.karatefighting.superhero.king.fighting.games&amp;hl=en_US" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>Kung Fu Karate Boxing Games 3D</h4><span class="mono">Android</span></div></li><li class="pcard" data-cat="aaa" data-stores="playstore"><div class="pmedia"><img src="./assets/images/fpsShooter.png" alt="FPS Shooting Games - Gun Game artwork" width="260" height="260" loading="lazy"><video muted loop playsinline preload="none" data-src="./assets/videos/video3.mp4" aria-hidden="true" tabindex="-1"></video><div class="pover"><p>First-person shooter mobile game featuring gun combat mechanics and tactical gameplay.</p><div class="acts"><button type="button" class="act vid" data-src="./assets/videos/video3.mp4" data-title="FPS Shooting Games - Gun Game">▶ Video</button><a class="act" href="https://play.google.com/store/apps/details?id=com.fun.games.commando.black.shadow" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>FPS Shooting Games - Gun Game</h4><span class="mono">Android</span></div></li><li class="pcard" data-cat="mobile" data-stores="playstore ios"><div class="pmedia"><img src="./assets/images/construction.png" alt="Idle Construction 3D artwork" width="260" height="260" loading="lazy"><div class="pover"><p>3D construction simulation game with idle mechanics and progression systems. Players build and manage construction projects with realistic 3D graphics and engaging gameplay.</p><div class="acts"><a class="act" href="https://play.google.com/store/apps/details?id=com.gpp.idleconstruction&amp;hl=en_AU" target="_blank" rel="noopener">Google Play</a><a class="act" href="https://apps.apple.com/us/app/idle-construction-3d/id1473951944" target="_blank" rel="noopener">App Store</a></div></div></div><div class="pmeta"><h4>Idle Construction 3D</h4><span class="mono">iOS · Android</span></div></li><li class="pcard" data-cat="mobile" data-stores="playstore ios"><div class="pmedia"><img src="./assets/images/busMania.png" alt="Bus Mania - Car Parking Jam artwork" width="260" height="260" loading="lazy"><video muted loop playsinline preload="none" data-src="./assets/videos/BusMania.mp4" aria-hidden="true" tabindex="-1"></video><div class="pover"><p>A challenging parking puzzle game where players navigate through colorful parking lots, solve puzzles, and ensure every passenger gets to their matching ride. Features unique gameplay mechanics and brain-teasing challenges.</p><div class="acts"><button type="button" class="act vid" data-src="./assets/videos/BusMania.mp4" data-title="Bus Mania - Car Parking Jam">▶ Video</button><a class="act" href="https://play.google.com/store/apps/details?id=com.together.CrazyBus&amp;hl=en_AU" target="_blank" rel="noopener">Google Play</a><a class="act" href="https://apps.apple.com/us/app/bus-mania-car-parking-jam/id6587552527" target="_blank" rel="noopener">App Store</a></div></div></div><div class="pmeta"><h4>Bus Mania - Car Parking Jam</h4><span class="mono">iOS · Android</span></div></li><li class="pcard" data-cat="aaa" data-stores="playstore steam ios"><div class="pmedia"><img src="./assets/images/teacher.png" alt="Scary Teacher 3D artwork" width="260" height="260" loading="lazy"><video muted loop playsinline preload="none" data-src="./assets/videos/video1.mp4" aria-hidden="true" tabindex="-1"></video><div class="pover"><p>Steam-based 3D adventure game featuring interactive gameplay with a unique teacher character and immersive environments.</p><div class="acts"><button type="button" class="act vid" data-src="./assets/videos/video1.mp4" data-title="Scary Teacher 3D">▶ Video</button><a class="act" href="https://play.google.com/store/apps/details?id=com.zakg.scaryteacher.hellgame&amp;hl=en" target="_blank" rel="noopener">Google Play</a><a class="act" href="https://store.steampowered.com/app/971470/Scary_Teacher_3D/" target="_blank" rel="noopener">Steam</a><a class="act" href="https://apps.apple.com/us/app/scary-teacher-3d/id1250783151" target="_blank" rel="noopener">App Store</a></div></div></div><div class="pmeta"><h4>Scary Teacher 3D</h4><span class="mono">Steam · iOS · Android</span></div></li><li class="pcard" data-cat="mobile" data-stores="playstore"><div class="pmedia"><img src="./assets/images/pixel-block.webp" alt="Pixel Art - Block Puzzle artwork" width="260" height="260" loading="lazy"><div class="pover"><p>Place colorful blocks, complete beautiful pixel art and relax with every puzzle.</p><div class="acts"><a class="act" href="https://play.google.com/store/apps/details?id=com.zplay.pixelBlock" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>Pixel Art - Block Puzzle</h4><span class="mono">Android</span></div></li><li class="pcard" data-cat="mobile" data-stores="playstore"><div class="pmedia"><img src="./assets/images/fit-puzzle.webp" alt="Fit Puzzle artwork" width="260" height="260" loading="lazy"><div class="pover"><p>Relax, rotate and fit colorful pieces into satisfying puzzles.</p><div class="acts"><a class="act" href="https://play.google.com/store/apps/details?id=com.zplay.fitPuzzle" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>Fit Puzzle</h4><span class="mono">Android</span></div></li><li class="pcard" data-cat="mobile" data-stores="playstore"><div class="pmedia"><img src="./assets/images/sticker-solitaire.webp" alt="Sticker Solitaire Card artwork" width="260" height="260" loading="lazy"><div class="pover"><p>Solve stunning sticker puzzles with a fresh twist on classic solitaire.</p><div class="acts"><a class="act" href="https://play.google.com/store/apps/details?id=com.zplay.stickerSolitaire" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>Sticker Solitaire Card</h4><span class="mono">Android</span></div></li><li class="pcard" data-cat="aaa" data-stores="playstore steam"><div class="pmedia"><img src="./assets/images/amilia.jpg" alt="Amelie And The Lost Spirit artwork" width="260" height="260" loading="lazy"><video muted loop playsinline preload="none" data-src="./assets/videos/video2.mp4" aria-hidden="true" tabindex="-1"></video><div class="pover"><p>Steam adventure game with captivating storytelling and exploration mechanics in a mystical world.</p><div class="acts"><button type="button" class="act vid" data-src="./assets/videos/video2.mp4" data-title="Amelie And The Lost Spirit">▶ Video</button><a class="act" href="https://play.google.com/store/apps/details?id=com.zakg.scaryteacher.escape.games&amp;hl=en_AU" target="_blank" rel="noopener">Google Play</a><a class="act" href="https://store.steampowered.com/app/2848950/Amelie_And_The_Lost_Spirit/" target="_blank" rel="noopener">Steam</a></div></div></div><div class="pmeta"><h4>Amelie And The Lost Spirit</h4><span class="mono">Steam · Android</span></div></li><li class="pcard" data-cat="aaa" data-stores="playstore"><div class="pmedia"><img src="./assets/images/car.png" alt="Real Highway Car Racing Game artwork" width="260" height="260" loading="lazy"><video muted loop playsinline preload="none" data-src="./assets/videos/video4.mp4" aria-hidden="true" tabindex="-1"></video><div class="pover"><p>High-speed car racing game with luxury cars, multiple game modes, and stunning 3D environments. Features traffic rush, challenges, time trials, and police chase modes.</p><div class="acts"><button type="button" class="act vid" data-src="./assets/videos/video4.mp4" data-title="Real Highway Car Racing Game">▶ Video</button><a class="act" href="https://play.google.com/store/apps/details?id=com.gamexis.racing.ferocity.apps&amp;hl=en_US" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>Real Highway Car Racing Game</h4><span class="mono">Android</span></div></li><li class="pcard" data-cat="aaa" data-stores="playstore"><div class="pmedia"><img src="./assets/images/sniper.png" alt="Sniper Shooter Mission Games artwork" width="260" height="260" loading="lazy"><video muted loop playsinline preload="none" data-src="./assets/videos/video5.mp4" aria-hidden="true" tabindex="-1"></video><div class="pover"><p>Sniper shooting mission game with precision targeting mechanics and challenging mission-based gameplay.</p><div class="acts"><button type="button" class="act vid" data-src="./assets/videos/video5.mp4" data-title="Sniper Shooter Mission Games">▶ Video</button><a class="act" href="https://play.google.com/store/apps/details?id=com.lf.sniper.gun.shooter.free.apps" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>Sniper Shooter Mission Games</h4><span class="mono">Android</span></div></li><li class="pcard" data-cat="aaa" data-stores="playstore"><div class="pmedia"><img src="./assets/images/bike.png" alt="Bike Stunt Game: Tricks Master artwork" width="260" height="260" loading="lazy"><div class="pover"><p>Award-winning bike stunt game with 250+ million downloads. Features freeride quests, light trigger modes, party fun, and multiplayer challenges with stunning visuals.</p><div class="acts"><a class="act" href="https://play.google.com/store/apps/details?id=com.knights.bikesstunt.motomaster" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>Bike Stunt Game: Tricks Master</h4><span class="mono">Android</span></div></li><li class="pcard" data-cat="aaa" data-stores="playstore"><div class="pmedia"><img src="./assets/images/minicar.png" alt="Mini Car Racing Game artwork" width="260" height="260" loading="lazy"><div class="pover"><p>Endless driving mobile racing game with mini cars and challenging raceway environments.</p><div class="acts"><a class="act" href="https://play.google.com/store/apps/details?id=com.ht.mini.car.raceway.endless.drive" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>Mini Car Racing Game</h4><span class="mono">Android</span></div></li><li class="pcard" data-cat="mobile" data-stores="playstore"><div class="pmedia"><img src="./assets/images/FitsortIcon.png" alt="Fit Sort artwork" width="260" height="260" loading="lazy"><video muted loop playsinline preload="none" data-src="./assets/videos/FitSort.mp4" aria-hidden="true" tabindex="-1"></video><div class="pover"><p>Can you perfectly mix, match, and blend your way to victory?</p><div class="acts"><button type="button" class="act vid" data-src="./assets/videos/FitSort.mp4" data-title="Fit Sort">▶ Video</button><a class="act" href="https://play.google.com/store/apps/details?id=com.hcgames.fitsortgp" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>Fit Sort</h4><span class="mono">Android</span></div></li><li class="pcard" data-cat="mobile" data-stores="playstore"><div class="pmedia"><img src="./assets/images/snakehole.png" alt="Snake Hole Out artwork" width="260" height="260" loading="lazy"><video muted loop playsinline preload="none" data-src="./assets/videos/snakehole.mp4" aria-hidden="true" tabindex="-1"></video><div class="pover"><p>A clever, colorful puzzle adventure that will twist your brain in the most satisfying way</p><div class="acts"><button type="button" class="act vid" data-src="./assets/videos/snakehole.mp4" data-title="Snake Hole Out">▶ Video</button><a class="act" href="https://play.google.com/store/apps/details?id=com.zplay.SnakeHole" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>Snake Hole Out</h4><span class="mono">Android</span></div></li><li class="pcard" data-cat="mobile" data-stores="playstore"><div class="pmedia"><img src="./assets/images/dive.png" alt="Dive Fever artwork" width="260" height="260" loading="lazy"><div class="pover"><p>Fish &amp; Sushi Time! Explore the sea, catch clown fishes, sharks, and even narwhals! Make them into sushi and sell to hungry customers. Earn lots of money and become the most successful billionaire!</p><div class="acts"><a class="act" href="https://play.google.com/store/apps/details?id=com.together.DiveFever" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>Dive Fever</h4><span class="mono">Android</span></div></li><li class="pcard" data-cat="mobile" data-stores="playstore"><div class="pmedia"><img src="./assets/images/sushi.png" alt="Mini Chef artwork" width="260" height="260" loading="lazy"><div class="pover"><p>Have the most satisfying cooking animation. Manage the pocket kitchen, and earn lots of money with your mini chefs! Features smooth animations and engaging cooking mechanics.</p><div class="acts"><a class="act" href="https://play.google.com/store/apps/details?id=com.together.MiniChef&amp;hl=en_AU" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>Mini Chef</h4><span class="mono">Android</span></div></li><li class="pcard" data-cat="mobile" data-stores="playstore"><div class="pmedia"><img src="./assets/images/screw.png" alt="Screw Mania - Tool Box Jam artwork" width="260" height="260" loading="lazy"><div class="pover"><p>A puzzle game where players solve tool box jams by strategically moving screws and tools. Features challenging puzzles and satisfying mechanics.</p><div class="acts"><a class="act" href="http://play.google.com/store/apps/details?id=com.together.ScrewManiaGP&amp;hl=en" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>Screw Mania - Tool Box Jam</h4><span class="mono">Android</span></div></li><li class="pcard" data-cat="mobile" data-stores="ios"><div class="pmedia"><img src="./assets/images/wood.png" alt="Wood Carve artwork" width="260" height="260" loading="lazy"><div class="pover"><p>Wood Carving Creative Artwork - An ornamental objects carving concept where you can craft beautiful wooden artwork. Features realistic physics for woodcarving and thousands of levels from simple designs to complex timber artifacts.</p><div class="acts"><a class="act" href="https://apps.apple.com/us/app/wood-carve/id1493179554" target="_blank" rel="noopener">App Store</a></div></div></div><div class="pmeta"><h4>Wood Carve</h4><span class="mono">iOS</span></div></li><li class="pcard" data-cat="mobile" data-stores="ios"><div class="pmedia"><img src="./assets/images/popstar.png" alt="Incognito Popstar artwork" width="260" height="260" loading="lazy"><div class="pover"><p>Will they recognize you? Get to your car without getting caught by your fans! Change your clothes and try not to be recognized while fulfilling Popstar&#x27;s wishes.</p><div class="acts"><a class="act" href="https://apps.apple.com/us/app/incognito-popstar/id1607998853" target="_blank" rel="noopener">App Store</a></div></div></div><div class="pmeta"><h4>Incognito Popstar</h4><span class="mono">iOS</span></div></li><li class="pcard" data-cat="mobile" data-stores="ios"><div class="pmedia"><img src="./assets/images/blobly.png" alt="Blobby Rush artwork" width="260" height="260" loading="lazy"><div class="pover"><p>Created realistic Jelly simulation for the Blobby Rush game with advanced physics and fluid dynamics. Features unique blob mechanics and smooth animations.</p><div class="acts"><a class="act" href="https://apps.apple.com/us/app/blobby-rush/id1592305740" target="_blank" rel="noopener">App Store</a></div></div></div><div class="pmeta"><h4>Blobby Rush</h4><span class="mono">iOS</span></div></li><li class="pcard" data-cat="mobile" data-stores="ios"><div class="pmedia"><img src="./assets/images/pearl.png" alt="Pearl Rush artwork" width="260" height="260" loading="lazy"><div class="pover"><p>Exciting pearl collection game with beautiful underwater graphics and engaging gameplay mechanics. Features smooth controls and challenging levels.</p><div class="acts"><a class="act" href="https://apps.apple.com/us/app/pearl-rush/id1579854104" target="_blank" rel="noopener">App Store</a></div></div></div><div class="pmeta"><h4>Pearl Rush</h4><span class="mono">iOS</span></div></li><li class="pcard" data-cat="mobile" data-stores="ios"><div class="pmedia"><img src="./assets/images/stuffed.png" alt="Stuffed Toy 3D artwork" width="260" height="260" loading="lazy"><div class="pover"><p>3D stuffed toy simulation game with realistic physics and engaging gameplay. Features beautiful graphics and satisfying toy interactions.</p><div class="acts"><a class="act" href="https://apps.apple.com/us/app/stuffed-toy-3d/id1509452305" target="_blank" rel="noopener">App Store</a></div></div></div><div class="pmeta"><h4>Stuffed Toy 3D</h4><span class="mono">iOS</span></div></li><li class="pcard" data-cat="mobile" data-stores="ios"><div class="pmedia"><img src="./assets/images/home.png" alt="Idle Home Makeover artwork" width="260" height="260" loading="lazy"><div class="pover"><p>Idle home renovation game where players transform houses with beautiful makeovers. Features progression systems and satisfying renovation mechanics.</p><div class="acts"><a class="act" href="https://apps.apple.com/us/app/idle-home-makeover/id1510732870" target="_blank" rel="noopener">App Store</a></div></div></div><div class="pmeta"><h4>Idle Home Makeover</h4><span class="mono">iOS</span></div></li><li class="pcard" data-cat="mobile" data-stores="ios"><div class="pmedia"><img src="./assets/images/dragon.png" alt="Dragon Match 3D artwork" width="260" height="260" loading="lazy"><div class="pover"><p>3D matching puzzle game with dragon-themed graphics and engaging gameplay mechanics. Features stunning visuals and challenging levels.</p><div class="acts"><a class="act" href="https://apps.apple.com/au/app/dragon-match-3d/id6502593603" target="_blank" rel="noopener">App Store</a></div></div></div><div class="pmeta"><h4>Dragon Match 3D</h4><span class="mono">iOS</span></div></li><li class="pcard" data-cat="mobile" data-stores="playstore"><div class="pmedia"><img src="./assets/images/town.png" alt="Town Demolish artwork" width="260" height="260" loading="lazy"><div class="pover"><p>The most enjoyable destruction experience! Smash all the buildings, destroy the whole world! Features casual gameplay with satisfying destruction mechanics.</p><div class="acts"><a class="act" href="https://play.google.com/store/apps/details?id=com.zplayhc.monstertown&amp;hl=en_AU" target="_blank" rel="noopener">Google Play</a></div></div></div><div class="pmeta"><h4>Town Demolish</h4><span class="mono">Android</span></div></li></ul><button type="button" class="rail-btn next" aria-label="Scroll right">→</button></div>
+
+    <div class="sub gap"><h3>AI in games <span class="cnt">(4)</span></h3><span class="mono">Unity · Python · ML</span></div>
+    <ul class="rows reveal" style="margin-bottom:clamp(36px,5vw,64px)">
+      <li class="row"><span class="when">Unity · Python · NLP · RL</span><h3>Sentiment-driven NPC &amp; AI dialogue system</h3><ul><li>Voice-driven, emotionally intelligent NPCs: speech-to-text in, AI-generated dialogue and speech synthesis out.</li><li>NPCs read the sentiment of what the player says (friendly, angry, neutral) and adapt, triggering quests, clues or challenges. Player reputation carries into later conversations.</li></ul></li>
+      <li class="row"><span class="when">Telemetry · ML</span><h3>Adaptive difficulty</h3><ul><li>K-means player model that groups players by behaviour and tunes difficulty to match.</li><li>Telemetry pipeline and ETL to feed it.</li></ul></li>
+      <li class="row"><span class="when">Unity · RL</span><h3>Reinforcement learning in Unity</h3><ul><li>Fixed slow training in a Unity RL setup.</li><li>Added model resume, so long runs survive interruptions instead of restarting from zero.</li></ul></li>
+      <li class="row"><span class="when">LLM</span><h3>Custom LLM</h3><ul><li>Built a general-purpose LLM pipeline from scratch: data preparation, training workflow, evaluation and integration into real-world tooling, then put it to work in game projects.</li><li>Focused on controllability, latency and product-ready deployment.</li></ul></li>
+    </ul>
+
+    <div class="sub gap"><h3>Beyond games</h3><span class="mono">Side project</span></div>
+    <article class="feature reveal" aria-labelledby="aero">
+      <div class="copy">
+        <span class="tag">Side project · Beyond games</span>
+        <h3 id="aero">AeroTalon</h3>
+        <p>AeroTalon is a flight-planning web app I built on my own, well outside my day job. You give it a route and it shows how the weather looks along the way, what the trip will burn and cost, and whether the aircraft is loaded within limits. Then it puts together a pack for the crew.</p>
+        <p>I started it to see how quickly I could get a handle on a field outside my usual work (aviation weather, fuel planning, weight and balance), and I kept going until it worked from start to finish.</p>
+        <div class="tech"><span class="chip">React</span><span class="chip">Vite</span><span class="chip">Interactive maps</span><span class="chip">PDF generation</span><span class="chip">Remotion demo video</span></div>
+      </div>
+      <ol>
+        <li><b>Route and weather analysis</b> compares candidate routes against conditions and the airports you could divert to.</li>
+        <li><b>Fuel and cost optimiser</b> shows the minimum-fuel and minimum-cost plans for the same trip, side by side.</li>
+        <li><b>Weight and balance</b> checks zero-fuel, take-off and landing weights against the CG envelope.</li>
+        <li><b>Historical replay and import</b> lets you replay real past weather and load passenger manifests from CSV or JSON.</li>
+        <li><b>Trip packs and briefings</b> export as PDFs ready to hand to a crew.</li>
+      </ol>
+    </article>
+
+    <div class="sub gap"><h3>Master’s &amp; data projects <span class="cnt">(4)</span></h3><span class="mono">Murdoch University · related personal work</span></div>
+    <ul class="mini reveal">
+      <li><h4>AI agent for university application assessment</h4><p>Rule-based and ML agent classifying applications as Unqualified, Conditional or Unconditional, with NLP scoring of personal statements and a review dashboard. Built and tested in Databricks.</p><span class="mono">Databricks · NLP · ML</span></li>
+      <li><h4>Interactive crime data visualisation</h4><p>Dashboard exploring Los Angeles crime data (2020 to 2024) by time, location and demographics with Pandas, Plotly and Dash.</p><span class="mono">Python · Plotly · Dash</span></li>
+      <li><h4>Global tuberculosis burden analysis</h4><p>Tableau dashboard on global TB incidence, mortality and case-detection gaps, with geospatial heatmaps and data-driven recommendations.</p><span class="mono">Tableau</span></li>
+      <li><h4>Phishing detection &amp; student dropout prediction</h4><p>Random Forest, Decision Trees and SVM classifiers; found academic performance to be the strongest predictor of retention.</p><span class="mono">Random Forest · SVM</span></li>
+    </ul>
+  </div>
 </section>
 
-<footer class="bg-[#0b0e1a] border-t border-[#1e2130] py-8">
-<div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-4">
-<p class="text-gray-600 text-sm">© 2024 Ahmed Arshad. All rights reserved.</p>
-<div class="flex gap-6">
-<p class="text-gray-600 text-sm">Perth, WA, Australia</p>
-</div>
-</div>
-</footer>
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head"><span class="mono">02 / Experience</span><h2>Ten years, <em>six</em> teams.</h2></div>
+    <ul class="rows reveal">
+      <li class="row current"><span class="when">Sep 2026 to Present<br>Remote · Part time</span><div><h3>Software Engineer</h3><span class="org">Newton Byte</span></div><ul><li>Building the core C# systems of a mobile truck simulator on Android and iOS: physics, missions, save data, settings and UI.</li><li>Integrating 3D models, animation, effects and audio, and optimising the game for mobile hardware.</li><li>Turning design documents into technical tasks, preparing builds and testing on real devices.</li></ul></li>
+      <li class="row"><span class="when">May 2022 to Sep 2026<br>Remote from Perth · Part time</span><div><h3>Senior Game Developer</h3><span class="org">ZPLAY (HK) Technology</span></div><ul><li>Built gameplay and runtime systems for live iOS and Android titles.</li><li>Developed a reusable backend-as-a-service SDK, custom level editors and internal tools, including remote level delivery for live content without client redeployment.</li><li>Fixed a critical crash on low-end Android devices, and reduced memory use and game size.</li><li>Mentored junior developers and reviewed code across time zones.</li></ul></li>
+      <li class="row"><span class="when">Jul 2021 to May 2022<br>Remote</span><div><h3>Senior Software Engineer</h3><span class="org">Mood Games</span></div><ul><li>Built gameplay features, physics and AI behaviour in Unity/C#.</li><li>Refactored legacy codebases and set up version control and CI/CD.</li></ul></li>
+      <li class="row"><span class="when">Sep 2020 to Jun 2021<br>Lahore</span><div><h3>Senior Software Engineer</h3><span class="org">GeniTeam Solutions</span></div><ul><li>Built gameplay, visual effects and augmented reality experiences.</li><li>Led QA for SDK development and built automation tools.</li></ul></li>
+      <li class="row"><span class="when">Jan 2019 to Aug 2020<br>Lahore</span><div><h3>Software Engineer</h3><span class="org">Sablo Studio</span></div><ul><li>Built reusable code modules and integrated third-party SDKs for mobile games.</li></ul></li>
+      <li class="row"><span class="when">Jan 2017 to Jan 2019<br>Lahore</span><div><h3>Software Engineer</h3><span class="org">Spirit Apps</span></div><ul><li>Developed and released mobile games in Unity/C#, from requirements through to release.</li></ul></li>
+    </ul>
+
+    <div class="sub" style="margin-top:clamp(40px,6vw,72px)"><h3>Studios &amp; startups</h3><span class="mono">Founder</span></div>
+    <ul class="rows reveal">
+      <li class="row"><span class="when">2023 to Present<br>On hold · Part time</span><div><h3>Founder</h3><span class="org">GameDice</span></div><ul><li>Founded a small games studio and worked with developers overseas on game projects.</li></ul></li>
+      <li class="row"><span class="when">2020 to 2022<br>Lahore</span><div><h3>Founder &amp; Studio Lead</h3><span class="org">Aperio Studio</span></div><ul><li>Founded and ran a game studio, leading a team of 11.</li><li>Developed game concepts, dealt with clients and investors, and presented at game jams and an innovation conference.</li></ul></li>
+    </ul>
+  </div>
+</section>
+
+<!-- TEACHING + EDUCATION -->
+<section id="teaching">
+  <div class="wrap">
+    <div class="sec-head"><span class="mono">03 / Teaching &amp; education</span><h2>Teaching and <em>study</em>.</h2></div>
+    <ul class="rows reveal" style="margin-bottom:clamp(36px,5vw,64px)">
+      <li class="row"><span class="when">Semesters 2025 &amp; 2026<br>Perth</span><div><h3>Casual Tutor</h3><span class="org">Murdoch University</span></div><ul><li>Tutored games software design and VR (ICT288), games UX and UI design (ICT396) and Python (ICT145).</li><li>Gave written feedback and student consultations, and ran workshops and online sessions.</li></ul></li>
+    </ul>
+    <div class="edu reveal">
+      <div><span class="mono">2025</span><h3>Master of Information Technology (AI &amp; Data Science)</h3><span class="org mono">Murdoch University</span></div>
+      <div><span class="mono">2017</span><h3>Bachelor of Science (Information Technology)</h3><span class="org mono">University of Education Lahore</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head"><span class="mono">04 / Skills</span><h2>What I <em>use</em>.</h2></div>
+    <div class="skills reveal">
+      <div class="skill"><h3>Games &amp; real-time 3D</h3><p>Unity, Unreal Engine, gameplay systems, animation, particle systems, <span>shaders (HLSL, Shader Graph),</span> AI-driven NPCs, multiplayer (Photon, Mirror), editor tools</p></div>
+      <div class="skill"><h3>Programming</h3><p>C#, C++, Python, JavaScript, SQL, <span>OOP, SOLID, design patterns, unit testing, code review</span></p></div>
+      <div class="skill"><h3>Performance</h3><p>Unity Profiler, Frame Debugger, Memory Profiler; <span>CPU, GPU and memory optimisation on low-end devices</span></p></div>
+      <div class="skill"><h3>AI</h3><p>PyTorch, TensorFlow, reinforcement learning, LLMs, NLP</p></div>
+      <div class="skill"><h3>Tools &amp; practices</h3><p>Git, JIRA, CI/CD, Docker, AWS, Agile, mentoring, <span>technical documentation</span></p></div>
+      <div class="skill"><h3>Also used</h3><p><span>Tableau, Power BI, R, Java, Blender, Trello, Databricks</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="sec-head"><span class="mono">05 / Contact</span><h2>Get in <em>touch</em>.</h2></div>
+    <div class="cgrid">
+      <div>
+        <a class="big" href="mailto:contact@ahmedarshad.me">contact@ahmedarshad.me</a>
+        <span class="mono">Perth, WA · Open to remote and contract work</span>
+        <div class="clist">
+          <a href="tel:+61429639836"><span>Phone</span><span>+61 429 639 836</span></a>
+          <a href="https://wa.me/61429639836?text=Hi%20Ahmed%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20talk." target="_blank" rel="noopener"><span>WhatsApp</span><span>Message ↗</span></a>
+          <a href="https://www.linkedin.com/in/ahmedarsh/" target="_blank" rel="noopener"><span>LinkedIn</span><span>ahmedarsh ↗</span></a>
+          <a href="https://github.com/ahmedarsh/" target="_blank" rel="noopener"><span>GitHub</span><span>ahmedarsh ↗</span></a>
+        </div>
+      </div>
+      <form id="contact-form" action="https://formspree.io/f/mjkrqoaj" method="POST">
+        <label>Name<input type="text" name="name" required autocomplete="name"></label>
+        <label>Email<input type="email" name="email" required autocomplete="email"></label>
+        <label>Message<textarea name="message" required rows="4"></textarea></label>
+        <button class="btn" type="submit">Send message <span class="arr">→</span></button>
+        <p class="msg" id="form-msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
 </main>
-</div>
 
-<!-- Portfolio Modal -->
-<div class="portfolio-modal-container" id="portfolio-modal-container" style="display:none;">
-<div class="portfolio-modal">
-<button class="portfolio-modal-close" id="portfolio-modal-close" aria-label="Close">&times;</button>
-<img id="portfolio-modal-img" src="" alt="" style="max-width:100%;margin-bottom:1rem; border-radius: 0.5rem;" />
-<h2 id="portfolio-modal-title" class="text-2xl font-bold text-white mb-4"></h2>
-<div id="portfolio-modal-description" style="margin-top:1rem; color: #9ca3af;"></div>
-</div>
-<div class="portfolio-modal-overlay" id="portfolio-modal-overlay"></div>
-</div>
+<dialog id="vmodal" aria-label="Game video"><div class="vbar"><span class="mono" id="vtitle"></span><button type="button" id="vclose" class="btn ghost" aria-label="Close video">Close ✕</button></div><video id="vplayer" controls playsinline preload="none"></video></dialog>
 
-<!-- Blog Modal -->
-<div class="blog-modal-container" data-blog-modal-container style="display: none;">
-<div class="blog-modal">
-<button class="blog-modal-close" data-blog-modal-close-btn aria-label="Close">&times;</button>
-<img data-blog-modal-img src="" alt="" class="blog-modal-img" style="max-width: 100%; margin-bottom: 1rem; border-radius: 0.5rem;" />
-<h2 data-blog-modal-title class="text-2xl font-bold text-white mb-4"></h2>
-<div data-blog-modal-meta class="text-gray-400 text-sm mb-4"></div>
-<div data-blog-modal-text style="margin-top: 1rem; color: #9ca3af;"></div>
-<div data-blog-modal-full-text style="display: none; margin-top: 1rem; color: #9ca3af;"></div>
-<button data-blog-read-more class="mt-4 px-6 py-2 bg-primary hover:bg-primary-dark text-white rounded-lg transition-all flex items-center gap-2" style="display: none;">
-<span>Click to read full story</span>
-<span class="material-symbols-outlined text-sm">expand_more</span>
-</button>
-</div>
-<div class="blog-modal-overlay" data-blog-overlay></div>
-</div>
-
-<!-- Video Modal -->
-<div id="video-modal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-black/90 backdrop-blur-sm" aria-hidden="true" role="dialog" aria-labelledby="video-modal-title">
-<div class="relative w-full h-full flex items-center justify-center p-4">
-<button id="video-modal-close" class="absolute top-4 right-4 z-10 text-white hover:text-primary transition-colors bg-black/50 rounded-full p-2 backdrop-blur-sm" aria-label="Close">
-<span class="material-symbols-outlined text-3xl">close</span>
-</button>
-<div class="relative w-full max-w-6xl max-h-[90vh] flex flex-col items-center">
-<h3 id="video-modal-title" class="text-2xl font-bold text-white mb-4 text-center"></h3>
-<video id="video-modal-player" class="w-full h-auto rounded-lg shadow-2xl" controls autoplay>
-<source id="video-modal-source" src="" type="video/mp4">
-Your browser does not support the video tag.
-</video>
-</div>
-</div>
-</div>
-
-<!-- Call Modal -->
-<div id="call-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/60 backdrop-blur-sm" aria-hidden="true" role="dialog" aria-labelledby="call-modal-title">
-<div class="relative bg-surface-dark border border-gray-700 rounded-2xl p-8 max-w-md w-full mx-4 shadow-2xl" id="call-modal-content">
-<button id="call-modal-close" class="absolute top-4 right-4 text-gray-400 hover:text-white transition-colors" aria-label="Close">
-<span class="material-symbols-outlined text-2xl">close</span>
-</button>
-<h3 id="call-modal-title" class="text-2xl font-bold text-white mb-4">Call Ahmed</h3>
-<p class="text-gray-400 mb-6">+61 429 639 836</p>
-<div class="flex gap-4">
-<button id="call-copy-btn" class="flex-1 px-6 py-3 rounded-lg bg-primary hover:bg-primary-dark text-white font-semibold transition-all">
-Copy
-</button>
-<button id="call-close-btn" class="flex-1 px-6 py-3 rounded-lg bg-gray-800 hover:bg-gray-700 text-white font-semibold transition-all">
-Close
-</button>
-</div>
-</div>
-</div>
-
-<script src="./assets/js/main.js" defer></script>
-<script src="./assets/js/portfolio.js" defer></script>
-<script src="./assets/js/clients-slider.js" defer></script>
+<footer><div class="wrap"><span class="mono">© 2026 Ahmed Arshad</span><span class="mono">Perth, WA · ahmedarshad.me</span></div></footer>
+<script src="./assets/js/site.js?v=20261213" defer></script>
 </body>
 </html>
