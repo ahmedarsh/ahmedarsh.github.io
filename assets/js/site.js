@@ -16,7 +16,7 @@
 
   // Active nav link
   var links = {};
-  d.querySelectorAll('.nav ul a').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
+  d.querySelectorAll('.nav ul a[href^="#"]').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
   if ('IntersectionObserver' in window) {
     var so = new IntersectionObserver(function (es) {
       es.forEach(function (e) {

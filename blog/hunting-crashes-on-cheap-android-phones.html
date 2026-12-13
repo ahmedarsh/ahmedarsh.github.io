@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hunting crashes that only happen on cheap Android phones | Ahmed Arshad</title>
+<meta name="description" content="A practical routine for tracking down memory crashes in live Unity games on low-end Android devices, from the Memory Profiler to texture and audio settings.">
+<link rel="canonical" href="https://ahmedarshad.me/blog/hunting-crashes-on-cheap-android-phones.html">
+<meta name="author" content="Ahmed Arshad">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Hunting crashes that only happen on cheap Android phones | Ahmed Arshad">
+<meta property="og:description" content="A practical routine for tracking down memory crashes in live Unity games on low-end Android devices, from the Memory Profiler to texture and audio settings.">
+<meta property="og:url" content="https://ahmedarshad.me/blog/hunting-crashes-on-cheap-android-phones.html">
+<meta property="og:image" content="https://ahmedarshad.me/assets/images/og-image.jpg">
+<meta property="og:site_name" content="Ahmed Arshad">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f0e8">
+<link rel="icon" type="image/png" href="../assets/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261214">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Hunting crashes that only happen on cheap Android phones", "description": "A practical routine for tracking down memory crashes in live Unity games on low-end Android devices, from the Memory Profiler to texture and audio settings.", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "inLanguage": "en-AU", "mainEntityOfPage": "https://ahmedarshad.me/blog/hunting-crashes-on-cheap-android-phones.html", "image": "https://ahmedarshad.me/assets/images/og-image.jpg", "author": {"@id": "https://ahmedarshad.me/#person"}, "publisher": {"@id": "https://ahmedarshad.me/#person"}}</script>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="../index.html#top"><i></i>Ahmed Arshad</a>
+<ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#teaching">Teaching</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../blog.html" class="on">Blog</a></li><li><a href="../index.html#contact">Contact</a></li></ul>
+<a class="btn" href="../assets/cv/AhmedArshad.pdf" target="_blank" rel="noopener">Résumé <span class="arr">↗</span></a></div></header>
+<main class="wrap">
+<article class="post-page">
+<a class="link back mono" href="../blog.html">← All posts</a>
+<span class="mono">Performance · 14 Dec 2026 · 2 min read</span>
+<h1 class="ph">Hunting crashes that only happen on cheap Android phones</h1>
+<div class="prose">
+<p>Most of the crash reports I deal with in live mobile games come from the bottom of the device range. A flagship phone forgives a lot: oversized textures, sloppy scene loading, a few hundred leaked megabytes. A budget phone with 2 or 3 GB of RAM does not, and the game just disappears.</p>
+<p>At ZPLAY I fixed a critical crash on low-end Android devices and, along the way, brought down memory use and game size. I won't go into any one title here. This is the routine I follow now whenever a crash only shows up on cheap hardware.</p>
+<h2>Get a real cheap phone</h2>
+<p>The editor and a modern test device will never run out of memory the way a four-year-old budget phone does. Keep one on your desk, and make it the device you test on first, not last. If you cannot reproduce the crash, you cannot be sure you fixed it.</p>
+<h2>Read memory before you read code</h2>
+<p>Take a Memory Profiler snapshot on the heaviest screen of the game, on the device. Sort by size. In my experience the answer is rarely in your C#. It is usually a handful of assets: textures far larger than they are ever drawn, long audio clips fully decompressed in memory, or meshes kept readable for no reason.</p>
+<h2>Shrink what you load</h2>
+<ul>
+<li><strong>Textures:</strong> lower the max size where the artwork allows it, use ASTC compression where the device supports it with ETC2 as the fallback, and pack UI into atlases.</li>
+<li><strong>Audio:</strong> stream music, keep short effects compressed in memory, and do not load long clips as decompressed PCM.</li>
+<li><strong>Meshes:</strong> turn off Read/Write unless something at runtime really needs it.</li>
+<li><strong>Build size:</strong> check the build report for assets nothing uses. A smaller download also helps install rates, which is a nice side effect.</li>
+</ul>
+<h2>Load less at once</h2>
+<p>If everything sits in memory because a scene references it, move the heavy parts behind Addressables or asset bundles and release them when the player leaves. Watch scene transitions in particular. For a moment the old scene and the new one can both be alive, and that spike is often the one that kills the app.</p>
+<h2>Check the spikes, not only the average</h2>
+<p>A game can sit comfortably at 60 percent of available memory and still crash when an ad SDK initialises or a big reward screen opens. Record the profiler through a full session on the cheap phone and look at the peaks. Pool objects that are created and destroyed constantly, and watch for allocations inside Update.</p>
+<h2>Confirm it, then watch it</h2>
+<p>Take the same snapshot after the fix, on the same device, and compare. Then ship and keep an eye on Android vitals in the Play Console or your crash reporter for a few days. A fix is only a fix once the crash rate says so.</p>
+</div>
+<div class="post-cta"><p>Written by <strong>Ahmed Arshad</strong>, a game developer and software engineer in Perth. Got a question or a project in mind?</p><a class="btn" href="../index.html#contact">Get in touch <span class="arr">→</span></a></div>
+</article>
+</main>
+<footer><div class="wrap"><span class="mono">© 2026 Ahmed Arshad, game developer in Perth, Western Australia</span><span class="mono"><a class="link" href="../index.html#contact">contact@ahmedarshad.me</a></span></div></footer>
+</body>
+</html>
