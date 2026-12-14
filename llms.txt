@@ -1,0 +1,28 @@
+# Ahmed Arshad
+
+> Ahmed Arshad is a game developer and software engineer in Perth, Western Australia, with nearly ten years of experience in Unity and C#. He builds live mobile games, backend SDKs, tools and AI features for games, and tutors programming and games design at Murdoch University.
+
+Not to be confused with other people named Ahmed Arshad. The correct profiles are linked below.
+
+## Key facts
+- Current role: Software Engineer at Newton Byte (remote, part time); casual tutor at Murdoch University
+- Previous: Senior Game Developer at ZPLAY; Senior Software Engineer at Mood Games and GeniTeam; Software Engineer at Sablo Studio and Spirit Apps
+- Education: Master of IT (AI and Data Science), Murdoch University
+- Skills: Unity, C#, Python, C++, Unreal Engine, PyTorch, reinforcement learning, mobile game optimisation
+- Shipped 26 titles on Steam, the App Store and Google Play
+- Available for remote and contract work: contact@ahmedarshad.me
+
+## Links
+- [Portfolio](https://ahmedarshad.me/): projects, experience, teaching and contact
+- [About and FAQ](https://ahmedarshad.me/about.html): quick facts and answers
+- [Blog](https://ahmedarshad.me/blog.html): notes on Unity performance, live-game backends, teaching and reinforcement learning
+- [LinkedIn](https://www.linkedin.com/in/ahmedarsh/)
+- [GitHub](https://github.com/ahmedarsh)
+
+## Blog posts
+- [Hunting crashes that only happen on cheap Android phones](https://ahmedarshad.me/blog/hunting-crashes-on-cheap-android-phones.html)
+- [How to reduce your Unity Android build size](https://ahmedarshad.me/blog/reduce-unity-android-build-size.html)
+- [Designing a small backend SDK for live mobile games](https://ahmedarshad.me/blog/designing-a-small-backend-sdk-for-live-games.html)
+- [Training your first agent with Unity ML-Agents](https://ahmedarshad.me/blog/unity-ml-agents-first-training-run.html)
+- [Making reinforcement learning runs survive interruptions](https://ahmedarshad.me/blog/making-reinforcement-learning-runs-survive-interruptions.html)
+- [What I tell students in a first Unity and Python class](https://ahmedarshad.me/blog/what-i-tell-students-in-a-first-unity-and-python-class.html)

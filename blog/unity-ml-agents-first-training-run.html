@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Training your first agent with Unity ML-Agents | Ahmed Arshad</title>
+<meta name="description" content="A beginner walkthrough of Unity ML-Agents: set up the Python trainer, define observations, actions and rewards, run mlagents-learn and read the results in TensorBoard.">
+<link rel="canonical" href="https://ahmedarshad.me/blog/unity-ml-agents-first-training-run.html">
+<meta name="author" content="Ahmed Arshad">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Training your first agent with Unity ML-Agents | Ahmed Arshad">
+<meta property="og:description" content="A beginner walkthrough of Unity ML-Agents: set up the Python trainer, define observations, actions and rewards, run mlagents-learn and read the results in TensorBoard.">
+<meta property="og:url" content="https://ahmedarshad.me/blog/unity-ml-agents-first-training-run.html">
+<meta property="og:image" content="https://ahmedarshad.me/assets/images/og-image.jpg">
+<meta property="og:site_name" content="Ahmed Arshad">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f0e8">
+<link rel="icon" type="image/png" href="../assets/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261214">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Training your first agent with Unity ML-Agents", "description": "A beginner walkthrough of Unity ML-Agents: set up the Python trainer, define observations, actions and rewards, run mlagents-learn and read the results in TensorBoard.", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "inLanguage": "en-AU", "mainEntityOfPage": "https://ahmedarshad.me/blog/unity-ml-agents-first-training-run.html", "image": "https://ahmedarshad.me/assets/images/og-image.jpg", "author": {"@id": "https://ahmedarshad.me/#person"}, "publisher": {"@id": "https://ahmedarshad.me/#person"}}</script>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="../index.html#top"><i></i>Ahmed Arshad</a>
+<ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#teaching">Teaching</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../blog.html" class="on">Blog</a></li><li><a href="../index.html#contact">Contact</a></li></ul>
+<a class="btn" href="../assets/cv/AhmedArshad.pdf" target="_blank" rel="noopener">Résumé <span class="arr">↗</span></a></div></header>
+<main class="wrap">
+<article class="post-page">
+<a class="link back mono" href="../blog.html">← All posts</a>
+<span class="mono">AI · 13 Dec 2026 · 3 min read</span>
+<h1 class="ph">Training your first agent with Unity ML-Agents</h1>
+<div class="prose">
+<p>Unity ML-Agents lets you train an agent inside a Unity scene using reinforcement learning, with the learning done by a Python trainer. I have used it for game AI work and I also help students with Python, so here is the plain version of how a first run fits together.</p>
+<h2>The three parts</h2>
+<ul>
+<li><strong>The Unity side:</strong> an Agent component on your character, plus a Behavior Parameters component that names the behaviour and sets the sizes of the observation and action spaces.</li>
+<li><strong>The Python side:</strong> the <code>mlagents</code> package, which runs the training algorithm, for example PPO.</li>
+<li><strong>A config file:</strong> a YAML file that sets the algorithm and its hyperparameters for each behaviour name.</li>
+</ul>
+<h2>Define observations, actions and rewards</h2>
+<p>This is where most of the effort goes. Observations are the numbers the agent can see, such as its velocity, the direction to the target or ray sensor results. Actions are what it can do, either continuous values like steering or discrete choices like jump or no jump. Rewards tell it what you want: a positive reward for reaching the goal, a small penalty for each step so it does not wander, and a larger penalty for failing.</p>
+<p>Keep the first version tiny. One agent, one goal, a few observations. If a simple version does not learn, a complicated one will not either.</p>
+<h2>Run the training</h2>
+<p>Install the Python package in a virtual environment, then start the trainer from a terminal and press Play in the editor when it asks:</p>
+<pre><code>mlagents-learn config.yaml --run-id=FirstRun</code></pre>
+<p>Use <code>--resume</code> to continue a run that stopped, and <code>--force</code> to overwrite an old run with the same id. I cover how to keep long runs safe in my post on <a class="link" href="./making-reinforcement-learning-runs-survive-interruptions.html">making reinforcement learning runs survive interruptions</a>.</p>
+<h2>Read the results</h2>
+<p>Training writes logs to a results folder. Open them with TensorBoard and watch the cumulative reward. It should trend upward. If it stays flat, the usual causes are a reward the agent cannot reach by chance, too few observations, or an environment that resets in a broken way.</p>
+<h2>Speed it up</h2>
+<p>Once it learns, train faster by running several copies of the environment, raising the time scale and turning off rendering in the training build. Then use the trained model in the scene as an inference-only agent.</p>
+<h2>What to try next</h2>
+<p>Add a curriculum that makes the task harder as the agent improves, or train an opponent against a copy of itself. Both are supported in the config file.</p>
+</div>
+<div class="post-cta"><p>Written by <strong>Ahmed Arshad</strong>, a game developer and software engineer in Perth. Got a question or a project in mind?</p><a class="btn" href="../index.html#contact">Get in touch <span class="arr">→</span></a></div>
+</article>
+</main>
+<footer><div class="wrap"><span class="mono">© 2026 Ahmed Arshad, game developer in Perth, Western Australia</span><span class="mono"><a class="link" href="../index.html#contact">contact@ahmedarshad.me</a></span></div></footer>
+</body>
+</html>

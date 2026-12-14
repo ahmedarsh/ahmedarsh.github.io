@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to reduce your Unity Android build size | Ahmed Arshad</title>
+<meta name="description" content="A practical checklist for shrinking a Unity Android build: read the build report, fix texture and audio import settings, strip unused code and split heavy content.">
+<link rel="canonical" href="https://ahmedarshad.me/blog/reduce-unity-android-build-size.html">
+<meta name="author" content="Ahmed Arshad">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How to reduce your Unity Android build size | Ahmed Arshad">
+<meta property="og:description" content="A practical checklist for shrinking a Unity Android build: read the build report, fix texture and audio import settings, strip unused code and split heavy content.">
+<meta property="og:url" content="https://ahmedarshad.me/blog/reduce-unity-android-build-size.html">
+<meta property="og:image" content="https://ahmedarshad.me/assets/images/og-image.jpg">
+<meta property="og:site_name" content="Ahmed Arshad">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f3f0e8">
+<link rel="icon" type="image/png" href="../assets/images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261214">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to reduce your Unity Android build size", "description": "A practical checklist for shrinking a Unity Android build: read the build report, fix texture and audio import settings, strip unused code and split heavy content.", "datePublished": "2026-12-14", "dateModified": "2026-12-14", "inLanguage": "en-AU", "mainEntityOfPage": "https://ahmedarshad.me/blog/reduce-unity-android-build-size.html", "image": "https://ahmedarshad.me/assets/images/og-image.jpg", "author": {"@id": "https://ahmedarshad.me/#person"}, "publisher": {"@id": "https://ahmedarshad.me/#person"}}</script>
+</head>
+<body>
+<header class="nav"><div class="wrap"><a class="brand" href="../index.html#top"><i></i>Ahmed Arshad</a>
+<ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#teaching">Teaching</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../blog.html" class="on">Blog</a></li><li><a href="../index.html#contact">Contact</a></li></ul>
+<a class="btn" href="../assets/cv/AhmedArshad.pdf" target="_blank" rel="noopener">Résumé <span class="arr">↗</span></a></div></header>
+<main class="wrap">
+<article class="post-page">
+<a class="link back mono" href="../blog.html">← All posts</a>
+<span class="mono">Performance · 14 Dec 2026 · 3 min read</span>
+<h1 class="ph">How to reduce your Unity Android build size</h1>
+<div class="prose">
+<p>Every megabyte in a mobile game's download costs installs, especially in markets where people pay for data or use phones with little storage. I have shrunk builds on live Unity titles at ZPLAY, and the same short list does most of the work each time. Here is the order I follow.</p>
+<h2>Start with the build report</h2>
+<p>After a build, open the Editor log or use the Build Report tools and sort the asset list by size. Do not guess. In most projects a small number of textures, audio clips and fonts account for the bulk of the download. Fix the top ten before touching anything else.</p>
+<h2>Textures are usually the biggest win</h2>
+<ul>
+<li>Lower the <strong>Max Size</strong> on textures that are never drawn at full resolution. A UI icon does not need 2048 pixels.</li>
+<li>Use ASTC compression for Android, with ETC2 as the fallback for older devices.</li>
+<li>Pack UI sprites into atlases and turn off mipmaps on UI textures.</li>
+<li>Turn off Read/Write unless code really reads the pixels at runtime, because it doubles the memory.</li>
+</ul>
+<h2>Audio</h2>
+<p>Long music tracks should use a compressed format with the load type set to streaming. Short effects can stay compressed in memory. Lower the quality slider on clips where nobody will hear the difference on a phone speaker, and convert stereo to mono for effects.</p>
+<h2>Models and animation</h2>
+<p>Disable Read/Write on meshes, turn on mesh compression where the artwork tolerates it, and remove animation curves you never use. Check that imported models are not carrying extra cameras, lights or materials.</p>
+<h2>Strip code you do not ship</h2>
+<p>Set the managed stripping level to a higher setting and test carefully, since stripping can remove code reached only through reflection. Remove unused packages from the Package Manager, because each one can pull in code and assets. Use IL2CPP with an architecture split where the store requires it.</p>
+<h2>Ship Android App Bundles and split heavy content</h2>
+<p>Google Play delivers an App Bundle as optimised APKs per device, which reduces download size without extra work from you. For content only some players reach, such as later levels or extra skins, move it into Addressables or asset bundles and download it on demand.</p>
+<h2>Check for duplicates</h2>
+<p>The same texture or sound can end up in two places, for example once in a scene and once in an Addressables group. The build report shows duplicates. Keep one copy and reference it.</p>
+<h2>Measure after every change</h2>
+<p>Rebuild, compare the report with the previous one, and keep a note of the size so you notice when it creeps back up. A smaller build also loads faster and uses less memory, which helps the crash problems I describe in my post on <a class="link" href="./hunting-crashes-on-cheap-android-phones.html">crashes on cheap Android phones</a>.</p>
+</div>
+<div class="post-cta"><p>Written by <strong>Ahmed Arshad</strong>, a game developer and software engineer in Perth. Got a question or a project in mind?</p><a class="btn" href="../index.html#contact">Get in touch <span class="arr">→</span></a></div>
+</article>
+</main>
+<footer><div class="wrap"><span class="mono">© 2026 Ahmed Arshad, game developer in Perth, Western Australia</span><span class="mono"><a class="link" href="../index.html#contact">contact@ahmedarshad.me</a></span></div></footer>
+</body>
+</html>
